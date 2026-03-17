@@ -21,6 +21,15 @@
   .no-print {
     display: none !important;
   }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  .certificate-card {
+    border-color: #b45309 !important;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+  }
 }
 
 @keyframes shake {
