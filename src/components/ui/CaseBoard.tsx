@@ -6,6 +6,16 @@ import { isChapterUnlocked } from "@/lib/gameState";
 import { useRouter } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 
+function parseBold(text: string): React.ReactNode[] {
+  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  return parts.map((part, i) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return <strong key={i}>{part.slice(2, -2)}</strong>;
+    }
+    return part;
+  });
+}
+
 interface Props {
   chapters: Chapter[];
   gameState: GameState;
@@ -63,7 +73,7 @@ export default function CaseBoard({ chapters, gameState }: Props) {
                     <span className="text-xs text-amber-400 font-bold">{t("current")}</span>
                   )}
                 </div>
-                <p className="text-sm text-white/60 truncate">{chapter.subtitle}</p>
+                <p className="text-sm text-white/60 truncate">{parseBold(chapter.subtitle)}</p>
                 {completed && (
                   <p className="text-xs text-green-300/70 mt-1">
                     {chapter.clue.icon} {chapter.clue.title}

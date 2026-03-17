@@ -25,7 +25,7 @@
       "hints": [
         "Take a look at the emails in your inbox — one of them mentions the missing release.",
         "The urgent email from the Release Manager should contain a direct link to the project.",
-        "Click on the email from Dana in the center of the screen — it contains the GitLab project link you need."
+        "Click on the email from Daniela in the center of the screen — it contains the GitLab project link you need."
       ],
       "elements": [
         {
@@ -53,7 +53,7 @@
           "y": 39,
           "width": 50,
           "height": 10,
-          "feedback": "You found it! This email from Dana (Release Manager) contains a link to the Phoenix project on GitLab. The release has disappeared and you've been called in to investigate."
+          "feedback": "You found it! This email from Daniela (Release Manager) contains a link to the Phoenix project on GitLab. The release has disappeared and you've been called in to investigate."
         },
         {
           "id": "email-meeting",
@@ -87,12 +87,12 @@
     },
     "clue": {
       "title": "The Distress Signal",
-      "description": "An urgent email from Dana, the Release Manager, reporting that release v2.5 of Project Phoenix has vanished from GitLab.",
+      "description": "An urgent email from Daniela, the Release Manager, reporting that release v2.5 of Project Phoenix has vanished from GitLab.",
       "icon": "🔍"
     },
     "narrative": {
-      "intro": "It's a quiet Tuesday morning. You're sipping your coffee, catching up on emails, when suddenly your phone buzzes. You've been called in as a consultant for Pinnacle Corp — their most important release has vanished without a trace. Time to open your inbox and start investigating.",
-      "outro": "Excellent work, detective! You've found the distress signal — an urgent email from Dana, the Release Manager. Release v2.5 of Project Phoenix has gone missing. The trail leads to GitLab. Let's head there now."
+      "intro": "It's a quiet Tuesday morning. You're sipping your coffee, catching up on emails, when suddenly your phone buzzes. You've been called in as a consultant for Ideawise Group Corp — their most important release has vanished without a trace. Time to open your inbox and start investigating.",
+      "outro": "Excellent work, detective! You've found the distress signal — an urgent email from Daniela, the Release Manager. Release v2.5 of Project Phoenix has gone missing. The trail leads to GitLab. Let's head there now."
     }
   },
   {
@@ -170,7 +170,7 @@
       "icon": "🗺️"
     },
     "narrative": {
-      "intro": "You follow the link from Dana's email and land on the Project Phoenix page in GitLab. It's a busy project — dozens of files, open issues, and recent merge requests. Before you can investigate the missing release, you need to learn how to navigate this workspace. Let's get oriented.",
+      "intro": "You follow the link from Daniela's email and land on the Project Phoenix page in GitLab. It's a busy project — dozens of files, open issues, and recent merge requests. Before you can investigate the missing release, you need to learn how to navigate this workspace. Let's get oriented.",
       "outro": "Great navigation skills, detective! You now know your way around a GitLab project. You've noticed something interesting — the project has a lot of recent activity. Time to dig into the files and see if the evidence is hiding in the repository."
     }
   },
@@ -207,7 +207,7 @@
           "id": "root-readme",
           "name": "README.md",
           "type": "file",
-          "content": "# Project Phoenix\n\nA next-generation platform for Pinnacle Corp.\n\n## Getting Started\nSee the docs/ folder for setup instructions."
+          "content": "# Project Phoenix\n\nA next-generation platform for Ideawise Group Corp.\n\n## Getting Started\nSee the docs/ folder for setup instructions."
         },
         {
           "id": "src-folder",
@@ -261,13 +261,13 @@
                   "id": "docs-release-notes",
                   "name": "release-notes-draft.md",
                   "type": "file",
-                  "content": "# Release v2.5 — DRAFT\n\n**Status:** MISSING — this release was tagged on March 10 but is no longer visible.\n\n**Note from Dana:** I prepared this release with features from 4 merge requests. After lunch on March 10, the release tag was gone. Last person to interact with the repo before it disappeared was user 'jordan_b'. Check the Issues for more context.\n\n**Features included:**\n- New dashboard UI\n- Performance improvements\n- Bug fix for login timeout\n- Updated onboarding flow"
+                  "content": "# Release v2.5 — DRAFT\n\n**Status:** MISSING — this release was tagged on March 10 but is no longer visible.\n\n**Note from Daniela:** I prepared this release with features from 4 merge requests. After lunch on March 10, the release tag was gone. Last person to interact with the repo before it disappeared was user 'jordan_b'. Check the Issues for more context.\n\n**Features included:**\n- New dashboard UI\n- Performance improvements\n- Bug fix for login timeout\n- Updated onboarding flow"
                 },
                 {
                   "id": "docs-team",
                   "name": "team-contacts.md",
                   "type": "file",
-                  "content": "# Team Contacts\n- Dana (Release Manager)\n- Jordan (Junior Developer)\n- Priya (Tech Lead)\n- Sam (QA Engineer)"
+                  "content": "# Team Contacts\n- Daniela (Release Manager)\n- Jordan (Junior Developer)\n- Priya (Tech Lead)\n- Sam (QA Engineer)"
                 }
               ]
             }
@@ -330,10 +330,10 @@
       "elements": [
         {
           "id": "issue-thread",
-          "content": "## Issue #142: Release v2.5 missing from tags\n**Labels:** critical, release  \n**Assignee:** Dana  \n**Milestone:** v2.5 Release\n\n---\n\n**Dana** (Release Manager) — March 10, 3:15 PM:  \nTeam, release v2.5 is no longer showing in our tags list. I tagged it this morning at 10:30 AM and everything looked fine. After lunch, the tag is gone. Has anyone been working in the repository today?\n\n---\n\n**Priya** (Tech Lead) — March 10, 3:22 PM:  \nThat's strange. I reviewed MR !87 this morning but didn't touch any tags. I merged it around 11 AM. Could a pipeline have removed it?\n\n---\n\n**Sam** (QA Engineer) — March 10, 3:30 PM:  \nI ran the test suite at 1 PM and everything passed. I didn't interact with any branches or tags directly. All my work was on the testing dashboard.\n\n---\n\n**Jordan** (Junior Developer) — March 10, 3:45 PM:  \nHey all — I was doing some cleanup on old branches after lunch, around 1:30 PM. I used a script to delete merged branches and stale tags. I might have accidentally included the v2.5 tag in the cleanup... 😰 I'm so sorry if that's what happened! I was just trying to keep the repo tidy.\n\n---\n\n**Dana** — March 10, 3:52 PM:  \nJordan, that would explain the timing. Don't worry, we'll figure out how to recover it. Let's check the merge request history to understand exactly what was included in v2.5.",
+          "content": "## Issue #142: Release v2.5 missing from tags\n**Labels:** critical, release  \n**Assignee:** Daniela  \n**Milestone:** v2.5 Release\n\n---\n\n**Daniela** (Release Manager) — March 10, 3:15 PM:  \nTeam, release v2.5 is no longer showing in our tags list. I tagged it this morning at 10:30 AM and everything looked fine. After lunch, the tag is gone. Has anyone been working in the repository today?\n\n---\n\n**Priya** (Tech Lead) — March 10, 3:22 PM:  \nThat's strange. I reviewed MR !87 this morning but didn't touch any tags. I merged it around 11 AM. Could a pipeline have removed it?\n\n---\n\n**Sam** (QA Engineer) — March 10, 3:30 PM:  \nI ran the test suite at 1 PM and everything passed. I didn't interact with any branches or tags directly. All my work was on the testing dashboard.\n\n---\n\n**Jordan** (Junior Developer) — March 10, 3:45 PM:  \nHey all — I was doing some cleanup on old branches after lunch, around 1:30 PM. I used a script to delete merged branches and stale tags. I might have accidentally included the v2.5 tag in the cleanup... 😰 I'm so sorry if that's what happened! I was just trying to keep the repo tidy.\n\n---\n\n**Daniela** — March 10, 3:52 PM:  \nJordan, that would explain the timing. Don't worry, we'll figure out how to recover it. Let's check the merge request history to understand exactly what was included in v2.5.",
           "question": "Which team member accidentally reveals what happened to the missing release?",
           "options": [
-            { "id": "opt-dana", "text": "Dana — she may have made an error when creating the tag" },
+            { "id": "opt-dana", "text": "Daniela — she may have made an error when creating the tag" },
             { "id": "opt-priya", "text": "Priya — her merge might have overwritten the release" },
             { "id": "opt-sam", "text": "Sam — the test suite could have triggered a cleanup" },
             { "id": "opt-jordan", "text": "Jordan — a branch cleanup script accidentally deleted the release tag" }
@@ -383,7 +383,7 @@
       "elements": [
         {
           "id": "mr-list",
-          "content": "## Merge Requests included in Release v2.5\n\n---\n\n**MR !86 — New Dashboard UI**  \n*Author: Priya | Merged: March 8*  \nAdds the redesigned dashboard with improved charts and navigation. All visual changes only — no backend impact. Reviewed by Sam. 14 files changed.\n\n---\n\n**MR !87 — Performance Improvements**  \n*Author: Sam | Merged: March 9*  \nOptimizes database queries for the reports page. Reduces load time from 4.2s to 1.1s. No UI changes. Reviewed by Priya. 6 files changed.\n\n---\n\n**MR !88 — Login Timeout Bug Fix**  \n*Author: Jordan | Merged: March 9*  \nFixes an issue where users were logged out after 5 minutes of inactivity. Extended the session timeout to 30 minutes. Small change, big impact. Reviewed by Dana. 2 files changed.\n\n---\n\n**MR !89 — Updated Release Pipeline**  \n*Author: Priya | Merged: March 10*  \nUpdates the CI/CD pipeline configuration to use a new semantic versioning tag format (v{major}.{minor}.{patch} instead of release-{date}). **Important:** This MR replaces the old .gitlab-ci.yml release job. Old release tags created before this merge will not be compatible with the new pipeline. Migration instructions are in the wiki.",
+          "content": "## Merge Requests included in Release v2.5\n\n---\n\n**MR !86 — New Dashboard UI**  \n*Author: Priya | Merged: March 8*  \nAdds the redesigned dashboard with improved charts and navigation. All visual changes only — no backend impact. Reviewed by Sam. 14 files changed.\n\n---\n\n**MR !87 — Performance Improvements**  \n*Author: Sam | Merged: March 9*  \nOptimizes database queries for the reports page. Reduces load time from 4.2s to 1.1s. No UI changes. Reviewed by Priya. 6 files changed.\n\n---\n\n**MR !88 — Login Timeout Bug Fix**  \n*Author: Jordan | Merged: March 9*  \nFixes an issue where users were logged out after 5 minutes of inactivity. Extended the session timeout to 30 minutes. Small change, big impact. Reviewed by Daniela. 2 files changed.\n\n---\n\n**MR !89 — Updated Release Pipeline**  \n*Author: Priya | Merged: March 10*  \nUpdates the CI/CD pipeline configuration to use a new semantic versioning tag format (v{major}.{minor}.{patch} instead of release-{date}). **Important:** This MR replaces the old .gitlab-ci.yml release job. Old release tags created before this merge will not be compatible with the new pipeline. Migration instructions are in the wiki.",
           "question": "Which merge request contains critical information for recovering the lost release?",
           "options": [
             { "id": "opt-mr86", "text": "MR !86 — The dashboard changes might have caused a conflict" },
@@ -493,7 +493,7 @@
               "id": "wiki-members",
               "name": "Members",
               "type": "file",
-              "content": "# Team Members\n\n- **Dana** — Release Manager\n- **Priya** — Tech Lead\n- **Jordan** — Junior Developer\n- **Sam** — QA Engineer\n\nContact the team lead (Priya) for access requests."
+              "content": "# Team Members\n\n- **Daniela** — Release Manager\n- **Priya** — Tech Lead\n- **Jordan** — Junior Developer\n- **Sam** — QA Engineer\n\nContact the team lead (Priya) for access requests."
             }
           ]
         }
@@ -522,7 +522,7 @@
         },
         {
           "heading": "The Full Picture",
-          "body": "Here's what happened: Dana created release v2.5 on the morning of March 10. That same day, Priya's MR !89 changed the release pipeline to use a new tag format. After lunch, Jordan ran a cleanup script that accidentally deleted the release tag. Because of the pipeline change, the release can't simply be re-tagged the old way — the team needs to follow the migration guide in the wiki to create a new semantic version tag (v2.5.0) pointing to the original commit."
+          "body": "Here's what happened: Daniela created release v2.5 on the morning of March 10. That same day, Priya's MR !89 changed the release pipeline to use a new tag format. After lunch, Jordan ran a cleanup script that accidentally deleted the release tag. Because of the pipeline change, the release can't simply be re-tagged the old way — the team needs to follow the migration guide in the wiki to create a new semantic version tag (v2.5.0) pointing to the original commit."
         },
         {
           "heading": "No Villains, Just Learning",

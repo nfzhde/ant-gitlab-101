@@ -25,7 +25,7 @@
       "hints": [
         "Schau dir die E-Mails in deinem Posteingang an — eine davon erwähnt das fehlende Release.",
         "Die dringende E-Mail vom Release Manager sollte einen direkten Link zum Projekt enthalten.",
-        "Klicke auf die E-Mail von Dana in der Mitte des Bildschirms — sie enthält den GitLab-Projektlink, den du brauchst."
+        "Klicke auf die E-Mail von Daniela in der Mitte des Bildschirms — sie enthält den GitLab-Projektlink, den du brauchst."
       ],
       "elements": [
         {
@@ -53,7 +53,7 @@
           "y": 39,
           "width": 50,
           "height": 10,
-          "feedback": "Gefunden! Diese E-Mail von Dana (Release Managerin) enthält einen Link zum Phoenix-Projekt auf GitLab. Das Release ist verschwunden und du wurdest hinzugerufen, um zu ermitteln."
+          "feedback": "Gefunden! Diese E-Mail von Daniela (Release Managerin) enthält einen Link zum Phoenix-Projekt auf GitLab. Das Release ist verschwunden und du wurdest hinzugerufen, um zu ermitteln."
         },
         {
           "id": "email-meeting",
@@ -87,12 +87,12 @@
     },
     "clue": {
       "title": "Das Notsignal",
-      "description": "Eine dringende E-Mail von Dana, der Release Managerin, die meldet, dass Release v2.5 von Project Phoenix aus GitLab verschwunden ist.",
+      "description": "Eine dringende E-Mail von Daniela, der Release Managerin, die meldet, dass Release v2.5 von Project Phoenix aus GitLab verschwunden ist.",
       "icon": "🔍"
     },
     "narrative": {
-      "intro": "Es ist ein ruhiger Dienstagmorgen. Du nippst an deinem Kaffee und gehst deine E-Mails durch, als plötzlich dein Telefon summt. Du wurdest als Berater für Pinnacle Corp hinzugezogen — ihr wichtigstes Release ist spurlos verschwunden. Zeit, deinen Posteingang zu öffnen und mit der Ermittlung zu beginnen.",
-      "outro": "Ausgezeichnete Arbeit, Detektiv! Du hast das Notsignal gefunden — eine dringende E-Mail von Dana, der Release Managerin. Release v2.5 von Project Phoenix ist verschwunden. Die Spur führt zu GitLab. Lass uns jetzt dorthin gehen."
+      "intro": "Es ist ein ruhiger Dienstagmorgen. Du nippst an deinem Kaffee und gehst deine E-Mails durch, als plötzlich dein Telefon summt. Du wurdest als Berater für Ideawise Group Corp hinzugezogen — ihr wichtigstes Release ist spurlos verschwunden. Zeit, deinen Posteingang zu öffnen und mit der Ermittlung zu beginnen.",
+      "outro": "Ausgezeichnete Arbeit, Detektiv! Du hast das Notsignal gefunden — eine dringende E-Mail von Daniela, der Release Managerin. Release v2.5 von Project Phoenix ist verschwunden. Die Spur führt zu GitLab. Lass uns jetzt dorthin gehen."
     }
   },
   {
@@ -170,7 +170,7 @@
       "icon": "🗺️"
     },
     "narrative": {
-      "intro": "Du folgst dem Link aus Danas E-Mail und landest auf der Project-Phoenix-Seite in GitLab. Es ist ein geschäftiges Projekt — Dutzende von Dateien, offene Issues und kürzliche Merge Requests. Bevor du das fehlende Release untersuchen kannst, musst du lernen, dich in diesem Arbeitsbereich zurechtzufinden. Lass uns uns orientieren.",
+      "intro": "Du folgst dem Link aus Danielas E-Mail und landest auf der Project-Phoenix-Seite in GitLab. Es ist ein geschäftiges Projekt — Dutzende von Dateien, offene Issues und kürzliche Merge Requests. Bevor du das fehlende Release untersuchen kannst, musst du lernen, dich in diesem Arbeitsbereich zurechtzufinden. Lass uns uns orientieren.",
       "outro": "Großartige Navigationsfähigkeiten, Detektiv! Du kennst dich jetzt in einem GitLab-Projekt aus. Dir ist etwas Interessantes aufgefallen — das Projekt hat viel aktuelle Aktivität. Zeit, in die Dateien einzutauchen und zu sehen, ob sich Beweise im Repository verstecken."
     }
   },
@@ -207,7 +207,7 @@
           "id": "root-readme",
           "name": "README.md",
           "type": "file",
-          "content": "# Project Phoenix\n\nEine Plattform der nächsten Generation für Pinnacle Corp.\n\n## Erste Schritte\nSiehe den Ordner docs/ für Einrichtungsanleitungen."
+          "content": "# Project Phoenix\n\nEine Plattform der nächsten Generation für Ideawise Group Corp.\n\n## Erste Schritte\nSiehe den Ordner docs/ für Einrichtungsanleitungen."
         },
         {
           "id": "src-folder",
@@ -261,13 +261,13 @@
                   "id": "docs-release-notes",
                   "name": "release-notes-draft.md",
                   "type": "file",
-                  "content": "# Release v2.5 — ENTWURF\n\n**Status:** FEHLEND — dieses Release wurde am 10. März getaggt, ist aber nicht mehr sichtbar.\n\n**Notiz von Dana:** Ich habe dieses Release mit Features aus 4 Merge Requests vorbereitet. Nach dem Mittagessen am 10. März war der Release-Tag verschwunden. Die letzte Person, die vor dem Verschwinden mit dem Repo interagiert hat, war Benutzer 'jordan_b'. Überprüft die Issues für mehr Kontext.\n\n**Enthaltene Features:**\n- Neues Dashboard-UI\n- Leistungsverbesserungen\n- Fehlerbehebung für Login-Timeout\n- Aktualisierter Onboarding-Flow"
+                  "content": "# Release v2.5 — ENTWURF\n\n**Status:** FEHLEND — dieses Release wurde am 10. März getaggt, ist aber nicht mehr sichtbar.\n\n**Notiz von Daniela:** Ich habe dieses Release mit Features aus 4 Merge Requests vorbereitet. Nach dem Mittagessen am 10. März war der Release-Tag verschwunden. Die letzte Person, die vor dem Verschwinden mit dem Repo interagiert hat, war Benutzer 'jordan_b'. Überprüft die Issues für mehr Kontext.\n\n**Enthaltene Features:**\n- Neues Dashboard-UI\n- Leistungsverbesserungen\n- Fehlerbehebung für Login-Timeout\n- Aktualisierter Onboarding-Flow"
                 },
                 {
                   "id": "docs-team",
                   "name": "team-contacts.md",
                   "type": "file",
-                  "content": "# Teamkontakte\n- Dana (Release Managerin)\n- Jordan (Junior-Entwickler)\n- Priya (Tech Lead)\n- Sam (QA-Ingenieur)"
+                  "content": "# Teamkontakte\n- Daniela (Release Managerin)\n- Jordan (Junior-Entwickler)\n- Priya (Tech Lead)\n- Sam (QA-Ingenieur)"
                 }
               ]
             }
@@ -330,10 +330,10 @@
       "elements": [
         {
           "id": "issue-thread",
-          "content": "## Issue #142: Release v2.5 fehlt in den Tags\n**Labels:** critical, release\n**Zugewiesen:** Dana\n**Meilenstein:** v2.5 Release\n\n---\n\n**Dana** (Release Managerin) — 10. März, 15:15 Uhr:\nTeam, Release v2.5 wird nicht mehr in unserer Tag-Liste angezeigt. Ich habe es heute Morgen um 10:30 Uhr getaggt und alles sah gut aus. Nach dem Mittagessen ist der Tag verschwunden. Hat heute jemand im Repository gearbeitet?\n\n---\n\n**Priya** (Tech Lead) — 10. März, 15:22 Uhr:\nDas ist seltsam. Ich habe heute Morgen MR !87 überprüft, aber keine Tags angefasst. Ich habe ihn gegen 11 Uhr zusammengeführt. Könnte eine **Pipeline** (Automatisierung) ihn entfernt haben?\n\n---\n\n**Sam** (QA-Ingenieur) — 10. März, 15:30 Uhr:\nIch habe die Testsuite um 13 Uhr durchlaufen lassen und alle Tests waren erfolgreich. Ich habe nicht direkt mit **Branches** (Zweigen) oder Tags interagiert. Meine gesamte Arbeit war auf dem Testing-Dashboard.\n\n---\n\n**Jordan** (Junior-Entwickler) — 10. März, 15:45 Uhr:\nHallo alle — ich habe nach dem Mittagessen, gegen 13:30 Uhr, alte **Branches** (Zweige) aufgeräumt. Ich habe ein Skript verwendet, um zusammengeführte Branches und veraltete Tags zu löschen. Möglicherweise habe ich den v2.5-Tag versehentlich in die Bereinigung einbezogen... 😰 Es tut mir wirklich leid, falls das passiert ist! Ich wollte nur das Repo ordentlich halten.\n\n---\n\n**Dana** — 10. März, 15:52 Uhr:\nJordan, das würde den zeitlichen Ablauf erklären. Mach dir keine Sorgen, wir finden eine Lösung. Lass uns die **Merge Request**-Historie überprüfen, um genau zu verstehen, was in v2.5 enthalten war.",
+          "content": "## Issue #142: Release v2.5 fehlt in den Tags\n**Labels:** critical, release\n**Zugewiesen:** Daniela\n**Meilenstein:** v2.5 Release\n\n---\n\n**Daniela** (Release Managerin) — 10. März, 15:15 Uhr:\nTeam, Release v2.5 wird nicht mehr in unserer Tag-Liste angezeigt. Ich habe es heute Morgen um 10:30 Uhr getaggt und alles sah gut aus. Nach dem Mittagessen ist der Tag verschwunden. Hat heute jemand im Repository gearbeitet?\n\n---\n\n**Priya** (Tech Lead) — 10. März, 15:22 Uhr:\nDas ist seltsam. Ich habe heute Morgen MR !87 überprüft, aber keine Tags angefasst. Ich habe ihn gegen 11 Uhr zusammengeführt. Könnte eine **Pipeline** (Automatisierung) ihn entfernt haben?\n\n---\n\n**Sam** (QA-Ingenieur) — 10. März, 15:30 Uhr:\nIch habe die Testsuite um 13 Uhr durchlaufen lassen und alle Tests waren erfolgreich. Ich habe nicht direkt mit **Branches** (Zweigen) oder Tags interagiert. Meine gesamte Arbeit war auf dem Testing-Dashboard.\n\n---\n\n**Jordan** (Junior-Entwickler) — 10. März, 15:45 Uhr:\nHallo alle — ich habe nach dem Mittagessen, gegen 13:30 Uhr, alte **Branches** (Zweige) aufgeräumt. Ich habe ein Skript verwendet, um zusammengeführte Branches und veraltete Tags zu löschen. Möglicherweise habe ich den v2.5-Tag versehentlich in die Bereinigung einbezogen... 😰 Es tut mir wirklich leid, falls das passiert ist! Ich wollte nur das Repo ordentlich halten.\n\n---\n\n**Daniela** — 10. März, 15:52 Uhr:\nJordan, das würde den zeitlichen Ablauf erklären. Mach dir keine Sorgen, wir finden eine Lösung. Lass uns die **Merge Request**-Historie überprüfen, um genau zu verstehen, was in v2.5 enthalten war.",
           "question": "Welches Teammitglied verrät versehentlich, was mit dem fehlenden Release passiert ist?",
           "options": [
-            { "id": "opt-dana", "text": "Dana — sie könnte beim Erstellen des Tags einen Fehler gemacht haben" },
+            { "id": "opt-dana", "text": "Daniela — sie könnte beim Erstellen des Tags einen Fehler gemacht haben" },
             { "id": "opt-priya", "text": "Priya — ihre Zusammenführung könnte das Release überschrieben haben" },
             { "id": "opt-sam", "text": "Sam — die Testsuite könnte eine Bereinigung ausgelöst haben" },
             { "id": "opt-jordan", "text": "Jordan — ein Branch-Bereinigungsskript hat versehentlich den Release-Tag gelöscht" }
@@ -383,7 +383,7 @@
       "elements": [
         {
           "id": "mr-list",
-          "content": "## In Release v2.5 enthaltene Merge Requests\n\n---\n\n**MR !86 — Neues Dashboard-UI**\n*Autor: Priya | Zusammengeführt: 8. März*\nFügt das überarbeitete Dashboard mit verbesserten Diagrammen und Navigation hinzu. Nur visuelle Änderungen — kein Backend-Einfluss. Geprüft von Sam. 14 Dateien geändert.\n\n---\n\n**MR !87 — Leistungsverbesserungen**\n*Autor: Sam | Zusammengeführt: 9. März*\nOptimiert Datenbankabfragen für die Berichtsseite. Reduziert die Ladezeit von 4,2s auf 1,1s. Keine UI-Änderungen. Geprüft von Priya. 6 Dateien geändert.\n\n---\n\n**MR !88 — Login-Timeout-Fehlerbehebung**\n*Autor: Jordan | Zusammengeführt: 9. März*\nBehebt ein Problem, bei dem Benutzer nach 5 Minuten Inaktivität abgemeldet wurden. Session-Timeout auf 30 Minuten verlängert. Kleine Änderung, große Wirkung. Geprüft von Dana. 2 Dateien geändert.\n\n---\n\n**MR !89 — Aktualisierte Release-**Pipeline** (Automatisierung)**\n*Autor: Priya | Zusammengeführt: 10. März*\nAktualisiert die CI/CD-**Pipeline**-Konfiguration auf ein neues semantisches Versionsformat für Tags (v{major}.{minor}.{patch} statt release-{date}). **Wichtig:** Dieser MR ersetzt den alten Release-Job in .gitlab-ci.yml. Alte Release-Tags, die vor diesem Merge erstellt wurden, sind nicht mit der neuen Pipeline kompatibel. Migrationsanweisungen befinden sich im **Wiki** (Wissensdatenbank).",
+          "content": "## In Release v2.5 enthaltene Merge Requests\n\n---\n\n**MR !86 — Neues Dashboard-UI**\n*Autor: Priya | Zusammengeführt: 8. März*\nFügt das überarbeitete Dashboard mit verbesserten Diagrammen und Navigation hinzu. Nur visuelle Änderungen — kein Backend-Einfluss. Geprüft von Sam. 14 Dateien geändert.\n\n---\n\n**MR !87 — Leistungsverbesserungen**\n*Autor: Sam | Zusammengeführt: 9. März*\nOptimiert Datenbankabfragen für die Berichtsseite. Reduziert die Ladezeit von 4,2s auf 1,1s. Keine UI-Änderungen. Geprüft von Priya. 6 Dateien geändert.\n\n---\n\n**MR !88 — Login-Timeout-Fehlerbehebung**\n*Autor: Jordan | Zusammengeführt: 9. März*\nBehebt ein Problem, bei dem Benutzer nach 5 Minuten Inaktivität abgemeldet wurden. Session-Timeout auf 30 Minuten verlängert. Kleine Änderung, große Wirkung. Geprüft von Daniela. 2 Dateien geändert.\n\n---\n\n**MR !89 — Aktualisierte Release-**Pipeline** (Automatisierung)**\n*Autor: Priya | Zusammengeführt: 10. März*\nAktualisiert die CI/CD-**Pipeline**-Konfiguration auf ein neues semantisches Versionsformat für Tags (v{major}.{minor}.{patch} statt release-{date}). **Wichtig:** Dieser MR ersetzt den alten Release-Job in .gitlab-ci.yml. Alte Release-Tags, die vor diesem Merge erstellt wurden, sind nicht mit der neuen Pipeline kompatibel. Migrationsanweisungen befinden sich im **Wiki** (Wissensdatenbank).",
           "question": "Welcher Merge Request enthält entscheidende Informationen zur Wiederherstellung des verlorenen Releases?",
           "options": [
             { "id": "opt-mr86", "text": "MR !86 — Die Dashboard-Änderungen könnten einen Konflikt verursacht haben" },
@@ -493,7 +493,7 @@
               "id": "wiki-members",
               "name": "Members",
               "type": "file",
-              "content": "# Teammitglieder\n\n- **Dana** — Release Managerin\n- **Priya** — Tech Lead\n- **Jordan** — Junior-Entwickler\n- **Sam** — QA-Ingenieur\n\nWende dich an die Teamleiterin (Priya) für Zugangsanfragen."
+              "content": "# Teammitglieder\n\n- **Daniela** — Release Managerin\n- **Priya** — Tech Lead\n- **Jordan** — Junior-Entwickler\n- **Sam** — QA-Ingenieur\n\nWende dich an die Teamleiterin (Priya) für Zugangsanfragen."
             }
           ]
         }
@@ -522,7 +522,7 @@
         },
         {
           "heading": "Das Gesamtbild",
-          "body": "Folgendes ist passiert: Dana erstellte Release v2.5 am Morgen des 10. März. Am selben Tag änderte Priyas MR !89 die Release-Pipeline auf ein neues Tag-Format. Nach dem Mittagessen führte Jordan ein Bereinigungsskript aus, das versehentlich den Release-Tag löschte. Aufgrund der Pipeline-Änderung kann das Release nicht einfach auf die alte Weise neu getaggt werden — das Team muss der Migrationsanleitung im Wiki folgen, um einen neuen semantischen Versions-Tag (v2.5.0) zu erstellen, der auf den ursprünglichen **Commit** verweist."
+          "body": "Folgendes ist passiert: Daniela erstellte Release v2.5 am Morgen des 10. März. Am selben Tag änderte Priyas MR !89 die Release-Pipeline auf ein neues Tag-Format. Nach dem Mittagessen führte Jordan ein Bereinigungsskript aus, das versehentlich den Release-Tag löschte. Aufgrund der Pipeline-Änderung kann das Release nicht einfach auf die alte Weise neu getaggt werden — das Team muss der Migrationsanleitung im Wiki folgen, um einen neuen semantischen Versions-Tag (v2.5.0) zu erstellen, der auf den ursprünglichen **Commit** verweist."
         },
         {
           "heading": "Keine Bösewichte, nur Lernen",
