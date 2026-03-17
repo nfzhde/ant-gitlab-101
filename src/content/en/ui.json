@@ -1,0 +1,41 @@
+{
+  "landing": {
+    "title": "The Vanishing Release",
+    "subtitle": "A GitLab Detective Mystery",
+    "namePlaceholder": "Enter your name, detective...",
+    "startButton": "Start Investigation",
+    "nameRequired": "Every detective needs a name!",
+    "welcomeBack": "Welcome back, {name}!"
+  },
+  "topBar": {
+    "home": "Home",
+    "chapters": "Case Board",
+    "resetProgress": "Reset Progress",
+    "resetConfirm": "This will erase all progress. Are you sure?"
+  },
+  "chapter": {
+    "learnPhase": "Briefing",
+    "playPhase": "Investigation",
+    "continue": "Continue",
+    "startInvestigation": "Begin Investigation",
+    "nextChapter": "Next Chapter",
+    "hintButton": "Ask for a hint",
+    "clueFound": "CLUE FOUND",
+    "chapterComplete": "Chapter Complete"
+  },
+  "certificate": {
+    "title": "Certificate of Completion",
+    "body": "This certifies that {name} has successfully solved The Vanishing Release and mastered the basics of GitLab navigation.",
+    "date": "Date: {date}",
+    "print": "Print Certificate"
+  },
+  "caseBoard": {
+    "title": "Case Board",
+    "locked": "Locked",
+    "completed": "Completed",
+    "current": "Current"
+  },
+  "accessibility": {
+    "storageWarning": "Your browser does not support local storage. Progress will not be saved between visits."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "landing": {
+    "title": "Das verschwundene Release",
+    "subtitle": "Ein GitLab-Detektivrätsel",
+    "namePlaceholder": "Gib deinen Namen ein, Detektiv...",
+    "startButton": "Ermittlung starten",
+    "nameRequired": "Jeder Detektiv braucht einen Namen!",
+    "welcomeBack": "Willkommen zurück, {name}!"
+  },
+  "topBar": {
+    "home": "Startseite",
+    "chapters": "Fallübersicht",
+    "resetProgress": "Fortschritt zurücksetzen",
+    "resetConfirm": "Dies löscht den gesamten Fortschritt. Bist du sicher?"
+  },
+  "chapter": {
+    "learnPhase": "Einweisung",
+    "playPhase": "Ermittlung",
+    "continue": "Weiter",
+    "startInvestigation": "Ermittlung beginnen",
+    "nextChapter": "Nächstes Kapitel",
+    "hintButton": "Hinweis anfordern",
+    "clueFound": "HINWEIS GEFUNDEN",
+    "chapterComplete": "Kapitel abgeschlossen"
+  },
+  "certificate": {
+    "title": "Abschlusszertifikat",
+    "body": "Hiermit wird bescheinigt, dass {name} den Fall \u201eDas verschwundene Release\u201c erfolgreich gelöst und die Grundlagen der GitLab-Navigation erlernt hat.",
+    "date": "Datum: {date}",
+    "print": "Zertifikat drucken"
+  },
+  "caseBoard": {
+    "title": "Fallübersicht",
+    "locked": "Gesperrt",
+    "completed": "Abgeschlossen",
+    "current": "Aktuell"
+  },
+  "accessibility": {
+    "storageWarning": "Dein Browser unterstützt keinen lokalen Speicher. Der Fortschritt wird zwischen Besuchen nicht gespeichert."
+  }
+}

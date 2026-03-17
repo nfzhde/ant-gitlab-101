@@ -1,0 +1,41 @@
+{
+  "landing": {
+    "title": "消失的版本",
+    "subtitle": "一个 GitLab 侦探之谜",
+    "namePlaceholder": "输入你的名字，侦探……",
+    "startButton": "开始调查",
+    "nameRequired": "每个侦探都需要一个名字！",
+    "welcomeBack": "欢迎回来，{name}！"
+  },
+  "topBar": {
+    "home": "首页",
+    "chapters": "案件面板",
+    "resetProgress": "重置进度",
+    "resetConfirm": "这将清除所有进度。确定吗？"
+  },
+  "chapter": {
+    "learnPhase": "简报",
+    "playPhase": "调查",
+    "continue": "继续",
+    "startInvestigation": "开始调查",
+    "nextChapter": "下一章",
+    "hintButton": "请求提示",
+    "clueFound": "发现线索",
+    "chapterComplete": "章节完成"
+  },
+  "certificate": {
+    "title": "结业证书",
+    "body": "兹证明 {name} 已成功破解\u201c消失的版本\u201d案件，掌握了 GitLab 基本导航技能。",
+    "date": "日期：{date}",
+    "print": "打印证书"
+  },
+  "caseBoard": {
+    "title": "案件面板",
+    "locked": "未解锁",
+    "completed": "已完成",
+    "current": "当前"
+  },
+  "accessibility": {
+    "storageWarning": "您的浏览器不支持本地存储。进度不会在访问之间保存。"
+  }
+}
