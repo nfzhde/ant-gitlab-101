@@ -1,1 +1,575 @@
-[]
+[
+  {
+    "id": "prologue",
+    "title": "Der Fall beginnt",
+    "subtitle": "Was ist GitLab?",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Willkommen bei GitLab",
+          "body": "**GitLab** ist eine Online-Plattform, auf der Teams gemeinsam an Softwareprojekten arbeiten. Stell es dir wie Google Docs vor, aber statt Dokumenten arbeiten die Leute gemeinsam an Code, Aufgaben und Releases. So wie Google Docs es mehreren Personen ermöglicht, dasselbe Dokument zu bearbeiten und jede Änderung nachzuverfolgen, macht GitLab dasselbe für ganze Softwareprojekte."
+        },
+        {
+          "heading": "Versionskontrolle: Die Zeitmaschine deines Projekts",
+          "body": "Im Kern von GitLab steht die **Versionskontrolle** — ein System, das jede jemals an einem Projekt vorgenommene Änderung aufzeichnet. Stell dir vor, das gemeinsame Laufwerk deines Unternehmens hätte einen magischen Rückgängig-Knopf, der dich zu jedem beliebigen Zeitpunkt zurückbringen könnte. Das ist Versionskontrolle. Jede Bearbeitung, jede Ergänzung, jede Löschung wird gespeichert, und du kannst jederzeit zurückgehen und sehen, wer was wann geändert hat."
+        },
+        {
+          "heading": "Mehr als nur Code-Speicher",
+          "body": "GitLab ist auch eine **Kollaborationsplattform**. Über die Dateispeicherung hinaus bietet es Werkzeuge zur Arbeitsplanung (**Issues** (Aufgaben)), zur Überprüfung von Änderungen (**Merge Requests** (Zusammenführungsanträge)), zum Schreiben von Dokumentation (**Wikis** (Wissensdatenbank)) und vieles mehr. Stell es dir als Projektzentrale vor, in der alles, was mit deiner Software zu tun hat, unter einem Dach lebt."
+        }
+      ]
+    },
+    "game": {
+      "type": "click-explore",
+      "instruction": "Du hast gerade eine dringende E-Mail über ein fehlendes Release erhalten. Durchsuche deinen Posteingang und das Dashboard, um den Link zum betroffenen GitLab-Projekt zu finden.",
+      "hints": [
+        "Schau dir die E-Mails in deinem Posteingang an — eine davon erwähnt das fehlende Release.",
+        "Die dringende E-Mail vom Release Manager sollte einen direkten Link zum Projekt enthalten.",
+        "Klicke auf die E-Mail von Dana in der Mitte des Bildschirms — sie enthält den GitLab-Projektlink, den du brauchst."
+      ],
+      "elements": [
+        {
+          "id": "email-spam",
+          "label": "Team-Mittagessen am Freitag 🍕",
+          "x": 25,
+          "y": 15,
+          "width": 50,
+          "height": 10,
+          "feedback": "Das ist nur eine Einladung zum Mittagessen — verlockend, aber nicht das, was wir jetzt brauchen!"
+        },
+        {
+          "id": "email-newsletter",
+          "label": "Firmen-Newsletter — März-Ausgabe",
+          "x": 25,
+          "y": 27,
+          "width": 50,
+          "height": 10,
+          "feedback": "Der Newsletter ist interessant, aber er hilft uns nicht, das fehlende Release zu finden."
+        },
+        {
+          "id": "email-urgent",
+          "label": "🚨 DRINGEND: Release v2.5 ist verschwunden!",
+          "x": 25,
+          "y": 39,
+          "width": 50,
+          "height": 10,
+          "feedback": "Gefunden! Diese E-Mail von Dana (Release Managerin) enthält einen Link zum Phoenix-Projekt auf GitLab. Das Release ist verschwunden und du wurdest hinzugerufen, um zu ermitteln."
+        },
+        {
+          "id": "email-meeting",
+          "label": "Erinnerung: Standup um 9:30 Uhr",
+          "x": 25,
+          "y": 51,
+          "width": 50,
+          "height": 10,
+          "feedback": "Eine Meeting-Erinnerung — wichtig für deinen Zeitplan, aber nicht für die Ermittlung."
+        },
+        {
+          "id": "email-hr",
+          "label": "Aktualisierte Urlaubsregelung",
+          "x": 25,
+          "y": 63,
+          "width": 50,
+          "height": 10,
+          "feedback": "Gut, über die Urlaubsregelung Bescheid zu wissen, aber das Rätsel löst sich nicht von selbst!"
+        },
+        {
+          "id": "dashboard-widget",
+          "label": "Projekt-Dashboard",
+          "x": 80,
+          "y": 20,
+          "width": 15,
+          "height": 25,
+          "feedback": "Das ist dein allgemeines Dashboard — aber die spezifischen Projektdetails stehen in der E-Mail."
+        }
+      ],
+      "correctAnswer": "email-urgent"
+    },
+    "clue": {
+      "title": "Das Notsignal",
+      "description": "Eine dringende E-Mail von Dana, der Release Managerin, die meldet, dass Release v2.5 von Project Phoenix aus GitLab verschwunden ist.",
+      "icon": "🔍"
+    },
+    "narrative": {
+      "intro": "Es ist ein ruhiger Dienstagmorgen. Du nippst an deinem Kaffee und gehst deine E-Mails durch, als plötzlich dein Telefon summt. Du wurdest als Berater für Pinnacle Corp hinzugezogen — ihr wichtigstes Release ist spurlos verschwunden. Zeit, deinen Posteingang zu öffnen und mit der Ermittlung zu beginnen.",
+      "outro": "Ausgezeichnete Arbeit, Detektiv! Du hast das Notsignal gefunden — eine dringende E-Mail von Dana, der Release Managerin. Release v2.5 von Project Phoenix ist verschwunden. Die Spur führt zu GitLab. Lass uns jetzt dorthin gehen."
+    }
+  },
+  {
+    "id": "ch1",
+    "title": "Der Tatort",
+    "subtitle": "Projekte & Navigation",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "**Projects** (Projekte): Die Basis deines Teams",
+          "body": "Ein **Project** (Projekt) in GitLab ist wie ein eigenes Büro für ein bestimmtes Produkt oder eine Initiative. Alles, was mit dieser Arbeit zu tun hat, lebt hier — die Dateien, die Aufgabenlisten, die Diskussionen, die Releases. Wenn du ein Projekt öffnest, siehst du seine Startseite, die normalerweise eine README-Datei anzeigt (wie ein Willkommensschild an der Bürotür, das erklärt, worum es in diesem Projekt geht)."
+        },
+        {
+          "heading": "**Groups** (Gruppen): Teams und Projekte organisieren",
+          "body": "**Groups** (Gruppen) sind wie Abteilungen in einem Unternehmen. Sie bündeln zusammengehörige Projekte und verwalten, wer Zugang hat. Zum Beispiel könnte die Gruppe ‚Marketing' Projekte wie ‚Website-Redesign' und ‚Kampagnen-Tracker' enthalten. Gruppen können sogar Untergruppen enthalten, genau wie eine Abteilung verschiedene Teams haben kann."
+        },
+        {
+          "heading": "Sich zurechtfinden",
+          "body": "GitLabs **Seitenleisten-Navigation** ist deine Karte. Auf der linken Seite jeder Seite findest du Links zu wichtigen Bereichen: **Issues** (Aufgabenliste), **Merge Requests** (vorgeschlagene Änderungen), **Repository** (Code-Speicher, deine Dateien), **CI/CD** (automatisierte Arbeitsabläufe) und **Wiki** (Wissensdatenbank, Dokumentation). Stell dir die Seitenleiste wie das Inhaltsverzeichnis eines Buches vor — es ist immer da, um dir zu helfen, zum richtigen Kapitel zu springen."
+        }
+      ]
+    },
+    "game": {
+      "type": "drag-match",
+      "instruction": "Du bist beim GitLab-Projekt angekommen. Ordne jedes Navigationselement auf der linken Seite seiner korrekten Beschreibung auf der rechten Seite zu, um zu beweisen, dass du dich zurechtfindest.",
+      "hints": [
+        "Überlege, was jedes Wort andeutet — 'Issues' klingt nach Problemen oder Aufgaben, die verfolgt werden müssen.",
+        "Ein 'Repository' (Code-Speicher) ist, wo Dateien gespeichert werden — wie eine Bibliothek oder ein Aktenschrank.",
+        "Ein 'Merge Request' (Zusammenführungsantrag) dreht sich um das Einreichen von Änderungen — wie das Einreichen eines Formulars zur Genehmigung."
+      ],
+      "elements": [
+        {
+          "id": "match-projects",
+          "source": "Projects",
+          "target": "Eigenständige Arbeitsbereiche, in denen Code, Issues und Dateien leben"
+        },
+        {
+          "id": "match-groups",
+          "source": "Groups",
+          "target": "Sammlungen, die verwandte Projekte organisieren und Teamzugang verwalten"
+        },
+        {
+          "id": "match-issues",
+          "source": "Issues",
+          "target": "Aufgaben-Tracker für Fehler, Features und To-do-Einträge"
+        },
+        {
+          "id": "match-repository",
+          "source": "Repository",
+          "target": "Wo alle Projektdateien und -ordner gespeichert sind"
+        },
+        {
+          "id": "match-merge-requests",
+          "source": "Merge Requests",
+          "target": "Vorschläge zum Hinzufügen oder Ändern von Code, die vor dem Zusammenführen geprüft werden"
+        },
+        {
+          "id": "match-wiki",
+          "source": "Wiki",
+          "target": "Integrierte Dokumentationsseiten für das Projekt"
+        }
+      ],
+      "correctAnswer": [
+        "match-projects",
+        "match-groups",
+        "match-issues",
+        "match-repository",
+        "match-merge-requests",
+        "match-wiki"
+      ]
+    },
+    "clue": {
+      "title": "Die Projektkarte",
+      "description": "Du hast Project Phoenix in GitLab kartiert. Das Projekt gehört zur Gruppe 'Platform Team' und hat aktive Issues, kürzliche Merge Requests und ein Wiki.",
+      "icon": "🗺️"
+    },
+    "narrative": {
+      "intro": "Du folgst dem Link aus Danas E-Mail und landest auf der Project-Phoenix-Seite in GitLab. Es ist ein geschäftiges Projekt — Dutzende von Dateien, offene Issues und kürzliche Merge Requests. Bevor du das fehlende Release untersuchen kannst, musst du lernen, dich in diesem Arbeitsbereich zurechtzufinden. Lass uns uns orientieren.",
+      "outro": "Großartige Navigationsfähigkeiten, Detektiv! Du kennst dich jetzt in einem GitLab-Projekt aus. Dir ist etwas Interessantes aufgefallen — das Projekt hat viel aktuelle Aktivität. Zeit, in die Dateien einzutauchen und zu sehen, ob sich Beweise im Repository verstecken."
+    }
+  },
+  {
+    "id": "ch2",
+    "title": "Die Beweislage",
+    "subtitle": "Dateien & **Repository** (Code-Speicher)",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Das **Repository** (Code-Speicher): Dein digitaler Aktenschrank",
+          "body": "Das **Repository** (Code-Speicher, kurz ‚Repo') ist der Ort, an dem alle Dateien eines Projekts leben. Stell es dir wie ein gemeinsames Netzlaufwerk vor — aber intelligenter. Es merkt sich jede Version jeder Datei, sodass nichts wirklich verloren geht. Du kannst Ordner durchsuchen, Dateien öffnen und Dokumentation lesen, alles direkt in deinem Webbrowser."
+        },
+        {
+          "heading": "READMEs und Dateistruktur",
+          "body": "Die meisten Projekte haben eine **README**-Datei auf der obersten Ebene — sie ist wie das Anschreiben des Projekts, das erklärt, was es tut und wie man anfängt. Dateien werden in **Ordnern** (auch Verzeichnisse genannt) organisiert, genau wie auf deinem eigenen Computer. Gängige Ordner sind `src/` für Quellcode, `docs/` für Dokumentation und `config/` für Einstellungen."
+        },
+        {
+          "heading": "Dateien in GitLab lesen",
+          "body": "Du brauchst keine spezielle Software, um Dateien in GitLab zu lesen. Klicke einfach auf eine beliebige Datei, um ihren Inhalt direkt im Browser anzuzeigen. GitLab fügt sogar Syntax-Highlighting für Code-Dateien hinzu, damit sie leichter zu lesen sind. Du kannst auch sehen, wann eine Datei zuletzt geändert wurde und wer sie geändert hat — wie ein eingebauter Prüfpfad."
+        }
+      ]
+    },
+    "game": {
+      "type": "search-find",
+      "instruction": "Jemand hat eine versteckte Notiz im Repository von Project Phoenix hinterlassen. Navigiere durch den Dateibaum, um die Datei mit einem Hinweis zum fehlenden Release zu finden.",
+      "hints": [
+        "Erkunde die Ordner, indem du sie anklickst — die Notiz könnte in einem Unterordner versteckt sein.",
+        "Überprüfe den Ordner docs/ — Leute hinterlassen oft Notizen in Dokumentationsverzeichnissen.",
+        "Schau in docs/internal/ nach — dort gibt es eine Datei namens 'release-notes-draft.md' mit Informationen über das fehlende Release."
+      ],
+      "elements": [
+        {
+          "id": "root-readme",
+          "name": "README.md",
+          "type": "file",
+          "content": "# Project Phoenix\n\nEine Plattform der nächsten Generation für Pinnacle Corp.\n\n## Erste Schritte\nSiehe den Ordner docs/ für Einrichtungsanleitungen."
+        },
+        {
+          "id": "src-folder",
+          "name": "src",
+          "type": "folder",
+          "children": [
+            {
+              "id": "src-app",
+              "name": "app.js",
+              "type": "file",
+              "content": "// Haupteinstiegspunkt der Anwendung\n// Nichts Ungewöhnliches hier — nur Standard-Startcode."
+            },
+            {
+              "id": "src-utils",
+              "name": "utils.js",
+              "type": "file",
+              "content": "// Hilfsfunktionen\n// Keine versteckten Hinweise in den Hilfsfunktionen."
+            }
+          ]
+        },
+        {
+          "id": "config-folder",
+          "name": "config",
+          "type": "folder",
+          "children": [
+            {
+              "id": "config-settings",
+              "name": "settings.yml",
+              "type": "file",
+              "content": "environment: production\nversion: 2.5\ndebug: false\n# Standardkonfiguration — nichts Außergewöhnliches."
+            }
+          ]
+        },
+        {
+          "id": "docs-folder",
+          "name": "docs",
+          "type": "folder",
+          "children": [
+            {
+              "id": "docs-setup",
+              "name": "setup-guide.md",
+              "type": "file",
+              "content": "# Einrichtungsanleitung\nFolge diesen Schritten, um deine Entwicklungsumgebung einzurichten.\n1. Abhängigkeiten installieren\n2. Einrichtungsskript ausführen\n\nKeine Hinweise zum Rätsel hier — nur langweilige Einrichtungsanleitungen."
+            },
+            {
+              "id": "docs-internal",
+              "name": "internal",
+              "type": "folder",
+              "children": [
+                {
+                  "id": "docs-release-notes",
+                  "name": "release-notes-draft.md",
+                  "type": "file",
+                  "content": "# Release v2.5 — ENTWURF\n\n**Status:** FEHLEND — dieses Release wurde am 10. März getaggt, ist aber nicht mehr sichtbar.\n\n**Notiz von Dana:** Ich habe dieses Release mit Features aus 4 Merge Requests vorbereitet. Nach dem Mittagessen am 10. März war der Release-Tag verschwunden. Die letzte Person, die vor dem Verschwinden mit dem Repo interagiert hat, war Benutzer 'jordan_b'. Überprüft die Issues für mehr Kontext.\n\n**Enthaltene Features:**\n- Neues Dashboard-UI\n- Leistungsverbesserungen\n- Fehlerbehebung für Login-Timeout\n- Aktualisierter Onboarding-Flow"
+                },
+                {
+                  "id": "docs-team",
+                  "name": "team-contacts.md",
+                  "type": "file",
+                  "content": "# Teamkontakte\n- Dana (Release Managerin)\n- Jordan (Junior-Entwickler)\n- Priya (Tech Lead)\n- Sam (QA-Ingenieur)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tests-folder",
+          "name": "tests",
+          "type": "folder",
+          "children": [
+            {
+              "id": "tests-main",
+              "name": "app.test.js",
+              "type": "file",
+              "content": "// Testsuite für app.js\n// Alle 47 Tests bestanden. Nichts Verdächtiges hier."
+            }
+          ]
+        }
+      ],
+      "correctAnswer": "docs-release-notes"
+    },
+    "clue": {
+      "title": "Der Entwurf der Release-Notizen",
+      "description": "Ein Entwurf der Release-Notizen zeigt, dass Release v2.5 am 10. März getaggt wurde, aber nach dem Mittagessen verschwand. Die letzte Person, die mit dem Repo interagierte, war 'jordan_b'.",
+      "icon": "📝"
+    },
+    "narrative": {
+      "intro": "Jetzt, da du dich auskennst, ist es Zeit, das Repository nach Beweisen zu durchsuchen. Die Dateien in einem Projekt können eine Geschichte erzählen — wenn man weiß, wo man suchen muss. Jemand könnte Brotkrumen im Dateibaum hinterlassen haben. Zeit zu erkunden.",
+      "outro": "Fantastischer Fund, Detektiv! Der Entwurf der Release-Notizen verrät uns, dass Release v2.5 am 10. März getaggt wurde, aber nach dem Mittagessen verschwand. Und da ist ein Name — 'jordan_b' war die letzte Person, die das Repository berührt hat. Lass uns die Issues überprüfen, um zu sehen, was das Team diskutiert hat."
+    }
+  },
+  {
+    "id": "ch3",
+    "title": "Die Zeugen",
+    "subtitle": "**Issues** (Aufgaben) & Kommentare",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "**Issues** (Aufgaben): Das Aufgabenboard deines Teams",
+          "body": "**Issues** (Aufgaben) in GitLab sind wie Haftnotizen an einer Projekttafel. Jedes Issue verfolgt eine einzelne Aufgabe, einen Fehlerbericht oder eine Idee. Sie haben einen Titel, eine Beschreibung und einen Kommentar-Thread, in dem Teammitglieder den Fortschritt diskutieren. Stell sie dir wie E-Mail-Threads vor — aber organisiert, durchsuchbar und mit tatsächlicher Arbeit verknüpft."
+        },
+        {
+          "heading": "Labels, Zugewiesene und Meilensteine",
+          "body": "Issues können mit **Labels** (farbcodierten Tags wie ‚Bug' oder ‚Hohe Priorität'), **Zugewiesenen** (wer ist verantwortlich) und **Meilensteinen** (zu welchem Release oder Termin sie gehören) organisiert werden. Es ist wie das Sortieren deiner Post in Ordner, jemandes Namen darauf zu schreiben und sie mit einem Fälligkeitsdatum zu versehen."
+        },
+        {
+          "heading": "Der Kommentar-Thread",
+          "body": "Der wertvollste Teil eines Issues ist oft der **Kommentar-Thread** — eine fortlaufende Konversation, in der Teammitglieder Aktualisierungen teilen, Fragen stellen und Entscheidungen treffen. Kommentare haben Zeitstempel und sind zugeordnet, sodass du immer weißt, wer was wann gesagt hat. Es ist wie ein Protokoll jedes Meetings zu einem Thema."
+        }
+      ]
+    },
+    "game": {
+      "type": "read-answer",
+      "instruction": "Lies den Issue-Thread unten sorgfältig. Eines der Teammitglieder verrät versehentlich ein wichtiges Detail darüber, was mit dem Release passiert ist. Wer liefert die entscheidende Information?",
+      "hints": [
+        "Lies jeden Kommentar aufmerksam — achte darauf, was die Leute sagen, was sie am 10. März getan haben.",
+        "Ein Teammitglied erwähnt, dass es um die Zeit des Verschwindens des Releases etwas mit Branches gemacht hat.",
+        "Jordans Kommentar über das Aufräumen alter Branches ist der Schlüssel — dabei wurde der Release-Tag versehentlich entfernt."
+      ],
+      "elements": [
+        {
+          "id": "issue-thread",
+          "content": "## Issue #142: Release v2.5 fehlt in den Tags\n**Labels:** critical, release\n**Zugewiesen:** Dana\n**Meilenstein:** v2.5 Release\n\n---\n\n**Dana** (Release Managerin) — 10. März, 15:15 Uhr:\nTeam, Release v2.5 wird nicht mehr in unserer Tag-Liste angezeigt. Ich habe es heute Morgen um 10:30 Uhr getaggt und alles sah gut aus. Nach dem Mittagessen ist der Tag verschwunden. Hat heute jemand im Repository gearbeitet?\n\n---\n\n**Priya** (Tech Lead) — 10. März, 15:22 Uhr:\nDas ist seltsam. Ich habe heute Morgen MR !87 überprüft, aber keine Tags angefasst. Ich habe ihn gegen 11 Uhr zusammengeführt. Könnte eine **Pipeline** (Automatisierung) ihn entfernt haben?\n\n---\n\n**Sam** (QA-Ingenieur) — 10. März, 15:30 Uhr:\nIch habe die Testsuite um 13 Uhr durchlaufen lassen und alle Tests waren erfolgreich. Ich habe nicht direkt mit **Branches** (Zweigen) oder Tags interagiert. Meine gesamte Arbeit war auf dem Testing-Dashboard.\n\n---\n\n**Jordan** (Junior-Entwickler) — 10. März, 15:45 Uhr:\nHallo alle — ich habe nach dem Mittagessen, gegen 13:30 Uhr, alte **Branches** (Zweige) aufgeräumt. Ich habe ein Skript verwendet, um zusammengeführte Branches und veraltete Tags zu löschen. Möglicherweise habe ich den v2.5-Tag versehentlich in die Bereinigung einbezogen... 😰 Es tut mir wirklich leid, falls das passiert ist! Ich wollte nur das Repo ordentlich halten.\n\n---\n\n**Dana** — 10. März, 15:52 Uhr:\nJordan, das würde den zeitlichen Ablauf erklären. Mach dir keine Sorgen, wir finden eine Lösung. Lass uns die **Merge Request**-Historie überprüfen, um genau zu verstehen, was in v2.5 enthalten war.",
+          "question": "Welches Teammitglied verrät versehentlich, was mit dem fehlenden Release passiert ist?",
+          "options": [
+            { "id": "opt-dana", "text": "Dana — sie könnte beim Erstellen des Tags einen Fehler gemacht haben" },
+            { "id": "opt-priya", "text": "Priya — ihre Zusammenführung könnte das Release überschrieben haben" },
+            { "id": "opt-sam", "text": "Sam — die Testsuite könnte eine Bereinigung ausgelöst haben" },
+            { "id": "opt-jordan", "text": "Jordan — ein Branch-Bereinigungsskript hat versehentlich den Release-Tag gelöscht" }
+          ]
+        }
+      ],
+      "correctAnswer": "opt-jordan"
+    },
+    "clue": {
+      "title": "Die Zeugenaussage",
+      "description": "Jordan, ein Junior-Entwickler, gibt zu, nach dem Mittagessen ein Branch-Bereinigungsskript ausgeführt zu haben, das versehentlich den v2.5-Release-Tag gelöscht hat. Es war keine Sabotage — nur ein gutgemeinter Fehler.",
+      "icon": "💬"
+    },
+    "narrative": {
+      "intro": "Die Spur führt zu den Issues des Projekts — dem Ort, an dem das Team Probleme bespricht und Aufgaben verfolgt. Es gibt ein kritisches Issue zum fehlenden Release. Zeit, die Konversation durchzulesen und herauszufinden, wer was weiß.",
+      "outro": "Das Rätsel nimmt Form an! Jordan, ein Junior-Entwickler, hat versehentlich den Release-Tag beim Aufräumen alter Branches gelöscht. Ein ehrlicher Fehler — keine Bösewichte hier, nur jemand, der Ordnung halten wollte. Aber wir müssen noch verstehen, was in diesem Release enthalten war. Lass uns die **Merge Requests** (Zusammenführungsanträge) untersuchen."
+    }
+  },
+  {
+    "id": "ch4",
+    "title": "Die Spur",
+    "subtitle": "**Merge Requests** (Zusammenführungsanträge)",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "**Merge Requests** (Zusammenführungsanträge): Änderungen vorschlagen",
+          "body": "Ein **Merge Request** (Zusammenführungsantrag, oft MR abgekürzt) ist wie das Einreichen eines Vorschlags bei der Arbeit. Du hast Änderungen in deiner eigenen Kopie des Projekts vorgenommen und möchtest sie nun in die Hauptversion einbringen. Der MR zeigt genau, was geändert wurde, und ermöglicht es anderen, deine Arbeit zu überprüfen, bevor sie akzeptiert wird. Es ist wie das Einsenden eines Berichtsentwurfs an deinen Vorgesetzten zur Genehmigung, bevor er abgelegt wird."
+        },
+        {
+          "heading": "Einen MR lesen: Beschreibungen und Diffs",
+          "body": "Jeder MR hat eine **Beschreibung** (die erklärt, was geändert wurde und warum) und einen **Diff** (einen Seite-an-Seite-Vergleich, der die alte und neue Version jeder Datei zeigt). Die Beschreibung ist wie ein Anschreiben, und der Diff ist wie die Änderungsverfolgung in einem Word-Dokument. Prüfer lesen beides, um zu entscheiden, ob die Änderungen in Ordnung sind."
+        },
+        {
+          "heading": "Der Merge-Prozess",
+          "body": "Wenn ein MR genehmigt wird, wird er **zusammengeführt** — die Änderungen werden Teil des Hauptprojekts. Der MR wird dann als ‚Zusammengeführt' angezeigt, mit einer Aufzeichnung, wer ihn genehmigt hat, wann er zusammengeführt wurde und welche Dateien betroffen waren. Dieser Prüfpfad ist unglaublich wertvoll, wenn etwas schiefgeht, denn du kannst jede Änderung zurückverfolgen."
+        }
+      ]
+    },
+    "game": {
+      "type": "read-answer",
+      "instruction": "Hier sind die vier Merge Requests, die in Release v2.5 enthalten waren. Überprüfe ihre Beschreibungen und identifiziere, welcher eine Änderung enthält, die Probleme verursachen könnte, wenn das Release neu erstellt werden muss.",
+      "hints": [
+        "Lies die Beschreibungen sorgfältig — suche nach allem, was das Überschreiben, Ersetzen oder Löschen bestehender Inhalte erwähnt.",
+        "Ein MR hat Änderungen an der Release-Konfiguration selbst vorgenommen — das könnte wichtig sein.",
+        "MR !89 hat die CI/CD-**Pipeline** (Automatisierung) aktualisiert, um eine neue Tagging-Strategie zu verwenden. Wenn das Release neu erstellt wird, funktioniert das alte Tag-Format nicht mit der neuen Pipeline — dieser MR ist der Schlüssel zur Wiederherstellung."
+      ],
+      "elements": [
+        {
+          "id": "mr-list",
+          "content": "## In Release v2.5 enthaltene Merge Requests\n\n---\n\n**MR !86 — Neues Dashboard-UI**\n*Autor: Priya | Zusammengeführt: 8. März*\nFügt das überarbeitete Dashboard mit verbesserten Diagrammen und Navigation hinzu. Nur visuelle Änderungen — kein Backend-Einfluss. Geprüft von Sam. 14 Dateien geändert.\n\n---\n\n**MR !87 — Leistungsverbesserungen**\n*Autor: Sam | Zusammengeführt: 9. März*\nOptimiert Datenbankabfragen für die Berichtsseite. Reduziert die Ladezeit von 4,2s auf 1,1s. Keine UI-Änderungen. Geprüft von Priya. 6 Dateien geändert.\n\n---\n\n**MR !88 — Login-Timeout-Fehlerbehebung**\n*Autor: Jordan | Zusammengeführt: 9. März*\nBehebt ein Problem, bei dem Benutzer nach 5 Minuten Inaktivität abgemeldet wurden. Session-Timeout auf 30 Minuten verlängert. Kleine Änderung, große Wirkung. Geprüft von Dana. 2 Dateien geändert.\n\n---\n\n**MR !89 — Aktualisierte Release-**Pipeline** (Automatisierung)**\n*Autor: Priya | Zusammengeführt: 10. März*\nAktualisiert die CI/CD-**Pipeline**-Konfiguration auf ein neues semantisches Versionsformat für Tags (v{major}.{minor}.{patch} statt release-{date}). **Wichtig:** Dieser MR ersetzt den alten Release-Job in .gitlab-ci.yml. Alte Release-Tags, die vor diesem Merge erstellt wurden, sind nicht mit der neuen Pipeline kompatibel. Migrationsanweisungen befinden sich im **Wiki** (Wissensdatenbank).",
+          "question": "Welcher Merge Request enthält entscheidende Informationen zur Wiederherstellung des verlorenen Releases?",
+          "options": [
+            { "id": "opt-mr86", "text": "MR !86 — Die Dashboard-Änderungen könnten einen Konflikt verursacht haben" },
+            { "id": "opt-mr87", "text": "MR !87 — Die Leistungsänderungen könnten das Release beeinflusst haben" },
+            { "id": "opt-mr88", "text": "MR !88 — Jordans Fehlerbehebung ist verdächtig, da Jordan den Tag gelöscht hat" },
+            { "id": "opt-mr89", "text": "MR !89 — Das Pipeline-Update hat das Tag-Format geändert und Migrationshinweise stehen im Wiki" }
+          ]
+        }
+      ],
+      "correctAnswer": "opt-mr89"
+    },
+    "clue": {
+      "title": "Die geänderte **Pipeline** (Automatisierung)",
+      "description": "MR !89 hat die Release-Pipeline auf ein neues Tag-Format umgestellt. Der alte Release-Tag funktioniert nicht mit der neuen Pipeline — Wiederherstellungsanweisungen sind im **Wiki** (Wissensdatenbank) des Projekts dokumentiert.",
+      "icon": "🔀"
+    },
+    "narrative": {
+      "intro": "Wir wissen, dass Jordan versehentlich den Tag gelöscht hat, aber um das Release wiederherzustellen, müssen wir verstehen, was darin enthalten war. Die Merge Requests erzählen die Geschichte jeder Änderung, die in v2.5 eingeflossen ist. Lass uns sie überprüfen und sehen, ob eine davon die Wiederherstellung erschwert.",
+      "outro": "Brillante Detektivarbeit! MR !89 hat die Release-Pipeline geändert, was bedeutet, dass das einfache Neuerstellen des alten Tags nicht funktionieren wird. Aber es gibt Hoffnung — die MR-Beschreibung erwähnt Migrationsanweisungen im **Wiki** (Wissensdatenbank). Das ist unsere nächste Station!"
+    }
+  },
+  {
+    "id": "ch5",
+    "title": "Die Lösung",
+    "subtitle": "**Wiki** (Wissensdatenbank) & Dokumentation",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Das **Wiki** (Wissensdatenbank): Die Wissensquelle deines Projekts",
+          "body": "Jedes GitLab-Projekt kann ein **Wiki** (Wissensdatenbank) haben — eine eingebaute Sammlung von Dokumentationsseiten. Stell es dir wie ein privates Wikipedia nur für dein Projekt vor. Teammitglieder können Seiten erstellen und bearbeiten, um Prozesse, Entscheidungen und Anleitungen zu dokumentieren. Anders als Dateien im Repository sind Wiki-Seiten so gestaltet, dass sie leicht zu lesen und zu aktualisieren sind."
+        },
+        {
+          "heading": "Dokumentation finden",
+          "body": "Wikis sind als Sammlung von **Seiten** organisiert, manchmal mit einer einfachen Namenskonvention gruppiert (wie ‚Einrichtung/Installation' oder ‚Anleitungen/Release-Prozess'). Du kannst die Seitenliste durchsuchen oder die Suchfunktion nutzen. Gute Dokumentation ist wie ein gutes Rezept — sie sagt dir genau, was du tun musst, Schritt für Schritt."
+        },
+        {
+          "heading": "Warum Dokumentation wichtig ist",
+          "body": "In Krisenzeiten — wie bei einem fehlenden Release — kann Dokumentation den Tag retten. Gut gepflegte Wikis enthalten Runbooks, Wiederherstellungsverfahren und Entscheidungsprotokolle. Das Team, das seine Prozesse dokumentiert, ist das Team, das sich am schnellsten erholt, wenn etwas schiefgeht. Wie man so sagt: ‚Die beste Zeit, Dokumentation zu schreiben, ist bevor man sie braucht.'"
+        }
+      ]
+    },
+    "game": {
+      "type": "search-find",
+      "instruction": "Der Merge Request erwähnte Wiederherstellungsanweisungen im Wiki. Navigiere durch die Wiki-Seiten und finde das Dokument, das erklärt, wie man das Release mit der neuen Pipeline neu erstellen kann.",
+      "hints": [
+        "Durchsuche die Wiki-Seiten — achte auf alles, was mit Releases oder Migration zu tun hat.",
+        "Der Bereich 'Anleitungen' enthält wahrscheinlich Prozessdokumentation.",
+        "Überprüfe die Seite 'Release-Migrationsanleitung' unter Anleitungen — sie enthält die schrittweisen Wiederherstellungsanweisungen."
+      ],
+      "elements": [
+        {
+          "id": "wiki-home",
+          "name": "Home",
+          "type": "file",
+          "content": "# Project Phoenix Wiki\n\nWillkommen in der Project Phoenix Wissensdatenbank.\n\n## Schnelllinks\n- [Einrichtungsanleitung](Setup/Getting-Started)\n- [Release-Prozess](Guides/Release-Process)\n- [Team-Übersicht](Team/Members)\n\nFür die neue Release-Pipeline siehe die [Release-Migrationsanleitung](Guides/Release-Migration-Guide)."
+        },
+        {
+          "id": "wiki-setup",
+          "name": "Setup",
+          "type": "folder",
+          "children": [
+            {
+              "id": "wiki-getting-started",
+              "name": "Getting Started",
+              "type": "file",
+              "content": "# Erste Schritte\n\n1. Repository klonen\n2. Abhängigkeiten mit `npm install` installieren\n3. `npm start` ausführen, um lokal zu starten\n\nKeine Release-Wiederherstellungsinfo hier — nur Standard-Einrichtung."
+            },
+            {
+              "id": "wiki-environments",
+              "name": "Environments",
+              "type": "file",
+              "content": "# Umgebungen\n\n- **Entwicklung:** dev.phoenix.internal\n- **Staging:** staging.phoenix.internal\n- **Produktion:** phoenix.pinnacle.com\n\nStandard-Umgebungsdokumentation."
+            }
+          ]
+        },
+        {
+          "id": "wiki-guides",
+          "name": "Guides",
+          "type": "folder",
+          "children": [
+            {
+              "id": "wiki-release-process",
+              "name": "Release Process",
+              "type": "file",
+              "content": "# Release-Prozess\n\n1. Sicherstellen, dass alle MRs für den Meilenstein zusammengeführt sind\n2. Einen Tag vom Hauptbranch erstellen\n3. Die CI/CD-**Pipeline** (Automatisierung) wird automatisch bauen und deployen\n\n**Hinweis:** Dieser Prozess wurde im März aktualisiert. Siehe die Release-Migrationsanleitung für die neuen Schritte."
+            },
+            {
+              "id": "wiki-migration-guide",
+              "name": "Release Migration Guide",
+              "type": "file",
+              "content": "# Release-Migrationsanleitung\n\n**Autorin:** Priya | **Zuletzt aktualisiert:** 10. März\n\n## Hintergrund\nSeit MR !89 verwenden wir semantische Versionierungs-Tags (v{major}.{minor}.{patch}) anstelle des alten datumsbasierten Formats.\n\n## Wie man ein Release unter dem neuen System neu erstellt\n\n1. Den **Commit**-SHA finden, auf den der alte Release verwies: Gehe zu **Repository > Commits** und finde den Merge-**Commit** vom Release-Datum\n2. Einen neuen Tag im neuen Format erstellen: `git tag v2.5.0 <commit-sha>`\n3. Den Tag pushen: `git push origin v2.5.0`\n4. Die neue Pipeline wird den semantischen Versions-Tag automatisch erkennen und das Release neu erstellen\n\n## Wichtig\n- Das alte Tag-Format (`release-20260310`) wird die neue Pipeline NICHT auslösen\n- Du MUSST das semantische Versionsformat verwenden\n- Kontaktiere Priya, wenn du Hilfe beim Identifizieren des richtigen **Commits** brauchst\n\n**Dies ist der Wiederherstellungsplan für alle verlorenen Release-Tags, die vor der Migration erstellt wurden.**"
+            },
+            {
+              "id": "wiki-code-review",
+              "name": "Code Review Guidelines",
+              "type": "file",
+              "content": "# Richtlinien für Code-Reviews\n\n- Jeder MR braucht mindestens eine Genehmigung\n- Auf Tests, Dokumentation und klare Commit-Nachrichten prüfen\n- Im Feedback freundlich und konstruktiv sein\n\nStandard-Code-Review-Praktiken — nicht relevant für das fehlende Release."
+            }
+          ]
+        },
+        {
+          "id": "wiki-team",
+          "name": "Team",
+          "type": "folder",
+          "children": [
+            {
+              "id": "wiki-members",
+              "name": "Members",
+              "type": "file",
+              "content": "# Teammitglieder\n\n- **Dana** — Release Managerin\n- **Priya** — Tech Lead\n- **Jordan** — Junior-Entwickler\n- **Sam** — QA-Ingenieur\n\nWende dich an die Teamleiterin (Priya) für Zugangsanfragen."
+            }
+          ]
+        }
+      ],
+      "correctAnswer": "wiki-migration-guide"
+    },
+    "clue": {
+      "title": "Der Wiederherstellungsplan",
+      "description": "Die Release-Migrationsanleitung im Wiki enthält schrittweise Anweisungen zur Neuerstellung des Releases mit dem neuen semantischen Versionsformat. Das alte Tag-Format funktioniert nicht — du musst v2.5.0 verwenden.",
+      "icon": "📚"
+    },
+    "narrative": {
+      "intro": "Der Merge Request hat uns auf die Wiederherstellungsanweisungen im Wiki hingewiesen. Das Projekt-Wiki ist unsere letzte Station, bevor wir dieses Rätsel lösen können. Irgendwo auf diesen Seiten liegt die Lösung, um das fehlende Release wiederherzustellen.",
+      "outro": "Du hast den Wiederherstellungsplan gefunden! Die Release-Migrationsanleitung im Wiki hat alles, was nötig ist, um das Release neu zu erstellen. Der alte Tag wurde durch Jordans Bereinigungsskript gelöscht, und die neue Pipeline erfordert einen semantischen Versions-Tag. Die Lösung ist klar — jetzt lass uns alles zusammenfügen."
+    }
+  },
+  {
+    "id": "epilogue",
+    "title": "Fall abgeschlossen",
+    "subtitle": "Die letzte Schlussfolgerung",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Was wir gelernt haben",
+          "body": "Im Laufe dieser Ermittlung hast du die Kernfunktionen von **GitLab** erkundet: das Navigieren in **Projects** (Projekten) und **Groups** (Gruppen), das Durchsuchen des **Repository** (Code-Speicher) nach Dateien, das Lesen von **Issues** (Aufgaben) und ihren Kommentar-Threads, das Analysieren von **Merge Requests** (Zusammenführungsanträgen) und ihren Änderungen sowie das Finden wichtiger Dokumentation im **Wiki** (Wissensdatenbank). Dies sind die Werkzeuge, die tausende Teams jeden Tag nutzen, um gemeinsam Software zu entwickeln."
+        },
+        {
+          "heading": "Das Gesamtbild",
+          "body": "Folgendes ist passiert: Dana erstellte Release v2.5 am Morgen des 10. März. Am selben Tag änderte Priyas MR !89 die Release-Pipeline auf ein neues Tag-Format. Nach dem Mittagessen führte Jordan ein Bereinigungsskript aus, das versehentlich den Release-Tag löschte. Aufgrund der Pipeline-Änderung kann das Release nicht einfach auf die alte Weise neu getaggt werden — das Team muss der Migrationsanleitung im Wiki folgen, um einen neuen semantischen Versions-Tag (v2.5.0) zu erstellen, der auf den ursprünglichen **Commit** verweist."
+        },
+        {
+          "heading": "Keine Bösewichte, nur Lernen",
+          "body": "Die wichtigste Lektion: Fehler passieren, und sie sind fast immer behebbar, wenn man gute Werkzeuge hat. Die **Versionskontrolle** hat den Code sicher gehalten, auch als der Tag gelöscht wurde. **Issues** (Aufgaben) ermöglichten dem Team transparente Kommunikation. **Merge Requests** (Zusammenführungsanträge) lieferten eine klare Änderungshistorie. Und das **Wiki** (Wissensdatenbank) enthielt die Wiederherstellungsanweisungen. GitLab hat nicht nur beim Erstellen der Software geholfen — es hat auch geholfen, sie zu retten."
+        }
+      ]
+    },
+    "game": {
+      "type": "puzzle-solve",
+      "instruction": "Du hast alle Hinweise gesammelt. Wähle nun die richtige Schlussfolgerung, die das Rätsel des verschwundenen Releases löst.",
+      "hints": [
+        "Überprüfe die gesammelten Hinweise — wer hat den Tag gelöscht, und warum kann er nicht einfach neu erstellt werden?",
+        "Denke daran: Jordans Bereinigung war versehentlich, und die Pipeline wurde am selben Tag geändert.",
+        "Die Antwort beinhaltet sowohl die versehentliche Löschung ALS AUCH die Notwendigkeit, das neue Tag-Format aus der Migrationsanleitung zu verwenden."
+      ],
+      "elements": [
+        {
+          "id": "conclusion-sabotage",
+          "text": "Jordan hat das Release absichtlich gelöscht, um einen Fehler in der Login-Timeout-Korrektur zu verbergen. Das Release sollte vollständig zurückgerollt werden.",
+          "isCorrect": false
+        },
+        {
+          "id": "conclusion-pipeline",
+          "text": "Die neue CI/CD-Pipeline aus MR !89 hat alte Tags automatisch gelöscht. Priya muss die Pipeline-Konfiguration reparieren.",
+          "isCorrect": false
+        },
+        {
+          "id": "conclusion-correct",
+          "text": "Jordans Bereinigungsskript hat versehentlich den v2.5-Tag gelöscht. Zur Wiederherstellung muss das Team einen neuen Tag im semantischen Versionsformat (v2.5.0) erstellen, wie in der Release-Migrationsanleitung im Wiki beschrieben.",
+          "isCorrect": true
+        },
+        {
+          "id": "conclusion-lost",
+          "text": "Das Release ist dauerhaft verloren, weil der Tag gelöscht wurde. Das Team muss die gesamte Arbeit aus den vier Merge Requests wiederholen.",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswer": "conclusion-correct"
+    },
+    "clue": {
+      "title": "Fall abgeschlossen",
+      "description": "Rätsel gelöst! Das Release verschwand durch eine versehentliche Bereinigung, und der Wiederherstellungsweg ist im Wiki dokumentiert. Kein Code ging verloren — GitLab hat alles sicher aufbewahrt.",
+      "icon": "🧩"
+    },
+    "narrative": {
+      "intro": "Alle Hinweise wurden gesammelt. Die E-Mails, der Dateibaum, der Issue-Thread, die Merge Requests und das Wiki — sie alle weisen auf eine Schlussfolgerung hin. Es ist Zeit, deine letzte Schlussfolgerung zu ziehen und diesen Fall abzuschließen.",
+      "outro": "Fall abgeschlossen, Detektiv! Du hast das Rätsel des verschwundenen Releases gelöst. Durch deine Ermittlung hast du nicht nur die Antwort gefunden — du hast gelernt, dich in GitLab wie ein Profi zurechtzufinden. **Projects** (Projekte), **Repository** (Code-Speicher), **Issues** (Aufgaben), **Merge Requests** (Zusammenführungsanträge) und **Wiki** (Wissensdatenbank): Das sind die Werkzeuge, die Softwareteams organisiert und widerstandsfähig halten. Denke daran: Auch wenn etwas schiefgeht, sind die Beweise immer da, wenn man weiß, wo man suchen muss. Herzlichen Glückwunsch!"
+    }
+  }
+]

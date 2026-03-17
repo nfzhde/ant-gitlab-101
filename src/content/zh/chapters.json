@@ -1,1 +1,575 @@
-[]
+[
+  {
+    "id": "prologue",
+    "title": "案件开始",
+    "subtitle": "什么是 GitLab？",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "欢迎来到 GitLab",
+          "body": "**GitLab** 是一个团队协作开发软件项目的在线平台。你可以把它想象成 Google Docs，但不是协作编辑文档，而是协作编写代码、管理任务和发布版本。就像 Google Docs 允许多人同时编辑同一个文档并追踪每一次修改一样，GitLab 对整个软件项目做了同样的事情。"
+        },
+        {
+          "heading": "版本控制：你项目的时光机",
+          "body": "GitLab 的核心是**版本控制**——一种记录项目中所有变更的系统。想象一下，如果你公司的共享文件夹有一个神奇的撤销按钮，可以把你带回到任何时间点。那就是版本控制。每一次编辑、每一次添加、每一次删除都被保存下来，你随时可以回溯，查看谁在什么时候做了什么修改。"
+        },
+        {
+          "heading": "不仅仅是代码存储",
+          "body": "GitLab 还是一个**协作平台**。除了存储文件，它还提供了规划工作（**Issue**（议题））、审查变更（**Merge Request**（合并请求））、编写文档（**Wiki**（知识库））等工具。你可以把它看作项目总部，所有与软件相关的内容都集中在一个地方。"
+        }
+      ]
+    },
+    "game": {
+      "type": "click-explore",
+      "instruction": "你刚收到一封关于缺失版本发布的紧急邮件。探索你的收件箱和仪表盘，找到受影响的 GitLab 项目链接。",
+      "hints": [
+        "看看你收件箱中的邮件——其中一封提到了缺失的版本发布。",
+        "发布经理发来的紧急邮件应该包含项目的直接链接。",
+        "点击屏幕中央 Dana 发来的邮件——里面包含你需要的 GitLab 项目链接。"
+      ],
+      "elements": [
+        {
+          "id": "email-spam",
+          "label": "周五团队午餐 🍕",
+          "x": 25,
+          "y": 15,
+          "width": 50,
+          "height": 10,
+          "feedback": "这只是一封午餐邀请——很诱人，但不是我们现在需要的！"
+        },
+        {
+          "id": "email-newsletter",
+          "label": "公司通讯——三月刊",
+          "x": 25,
+          "y": 27,
+          "width": 50,
+          "height": 10,
+          "feedback": "通讯很有趣，但它帮不了我们找到缺失的版本发布。"
+        },
+        {
+          "id": "email-urgent",
+          "label": "🚨 紧急：Release v2.5 消失了！",
+          "x": 25,
+          "y": 39,
+          "width": 50,
+          "height": 10,
+          "feedback": "你找到了！这封来自 Dana（发布经理）的邮件包含了 Phoenix 项目在 GitLab 上的链接。版本发布已经消失，你被召来调查此事。"
+        },
+        {
+          "id": "email-meeting",
+          "label": "提醒：9:30 站会",
+          "x": 25,
+          "y": 51,
+          "width": 50,
+          "height": 10,
+          "feedback": "会议提醒——对你的日程很重要，但对调查没帮助。"
+        },
+        {
+          "id": "email-hr",
+          "label": "更新的假期政策",
+          "x": 25,
+          "y": 63,
+          "width": 50,
+          "height": 10,
+          "feedback": "了解假期政策是好事，但谜题不会自己解开！"
+        },
+        {
+          "id": "dashboard-widget",
+          "label": "项目仪表盘",
+          "x": 80,
+          "y": 20,
+          "width": 15,
+          "height": 25,
+          "feedback": "这是你的总仪表盘——但具体的项目详情在邮件里。"
+        }
+      ],
+      "correctAnswer": "email-urgent"
+    },
+    "clue": {
+      "title": "求救信号",
+      "description": "一封来自发布经理 Dana 的紧急邮件，报告 Project Phoenix 的 release v2.5 从 GitLab 上消失了。",
+      "icon": "🔍"
+    },
+    "narrative": {
+      "intro": "一个平静的周二早晨。你正在喝着咖啡，查看邮件，突然手机响了。你被请来担任 Pinnacle 公司的顾问——他们最重要的一个版本发布不翼而飞了。是时候打开收件箱开始调查了。",
+      "outro": "干得漂亮，侦探！你找到了求救信号——一封来自发布经理 Dana 的紧急邮件。Project Phoenix 的 Release v2.5 失踪了。线索指向了 GitLab。让我们现在就去看看。"
+    }
+  },
+  {
+    "id": "ch1",
+    "title": "现场勘查",
+    "subtitle": "项目与导航",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "**Project**（项目）：你团队的大本营",
+          "body": "GitLab 中的 **Project**（项目）就像是为某个特定产品或计划设立的专属办公室。所有与这项工作相关的内容都在这里——文件、任务列表、讨论、版本发布。当你打开一个项目时，你会看到它的主页，通常会显示一个 README 文件（就像办公室门上的欢迎牌，解释这个项目是做什么的）。"
+        },
+        {
+          "heading": "**Group**（群组）：组织团队和项目",
+          "body": "**Group**（群组）就像公司的部门。它们将相关的项目捆绑在一起，并管理谁有访问权限。例如，「市场部」群组可能包含「网站改版」和「活动追踪器」等项目。群组甚至可以包含子群组，就像一个部门可以有不同的团队一样。"
+        },
+        {
+          "heading": "找到你的方向",
+          "body": "GitLab 的**侧边栏导航**就是你的地图。在每个页面的左侧，你会找到关键区域的链接：**Issue**（议题，你的任务列表）、**Merge Request**（合并请求，提议的变更）、**Repository**（代码仓库，你的文件）、**CI/CD**（持续集成/持续部署，自动化工作流）和 **Wiki**（知识库，文档）。把侧边栏想象成一本书的目录——它始终在那里帮助你跳转到正确的章节。"
+        }
+      ]
+    },
+    "game": {
+      "type": "drag-match",
+      "instruction": "你已到达 GitLab 项目。将左侧的每个导航项匹配到右侧正确的描述，证明你能找到自己的方向。",
+      "hints": [
+        "想想每个词暗示着什么——'Issue' 听起来像是要跟踪的问题或任务。",
+        "'Repository'（代码仓库）是存储文件的地方——就像图书馆或文件柜。",
+        "'Merge Request'（合并请求）是关于提交变更——就像提交一份审批表单。"
+      ],
+      "elements": [
+        {
+          "id": "match-projects",
+          "source": "Projects",
+          "target": "代码、议题和文件所在的独立工作空间"
+        },
+        {
+          "id": "match-groups",
+          "source": "Groups",
+          "target": "组织相关项目并管理团队访问权限的集合"
+        },
+        {
+          "id": "match-issues",
+          "source": "Issues",
+          "target": "用于跟踪缺陷、功能和待办事项的任务追踪器"
+        },
+        {
+          "id": "match-repository",
+          "source": "Repository",
+          "target": "存储所有项目文件和文件夹的地方"
+        },
+        {
+          "id": "match-merge-requests",
+          "source": "Merge Requests",
+          "target": "提交代码添加或修改的提案，合并前需审查"
+        },
+        {
+          "id": "match-wiki",
+          "source": "Wiki",
+          "target": "项目的内置文档页面"
+        }
+      ],
+      "correctAnswer": [
+        "match-projects",
+        "match-groups",
+        "match-issues",
+        "match-repository",
+        "match-merge-requests",
+        "match-wiki"
+      ]
+    },
+    "clue": {
+      "title": "项目地图",
+      "description": "你已经绘制了 Project Phoenix 在 GitLab 中的地图。该项目属于 'Platform Team' 群组，有活跃的议题、最近的合并请求和一个知识库。",
+      "icon": "🗺️"
+    },
+    "narrative": {
+      "intro": "你点击了 Dana 邮件中的链接，来到了 GitLab 上的 Project Phoenix 页面。这是一个繁忙的项目——数十个文件、待处理的议题和最近的合并请求。在你调查缺失的版本发布之前，你需要学会如何浏览这个工作空间。让我们先熟悉一下环境。",
+      "outro": "出色的导航能力，侦探！你现在已经知道如何在 GitLab 项目中找到方向了。你注意到了一些有趣的事情——这个项目最近有大量活动。是时候深入文件，看看证据是否隐藏在代码仓库中了。"
+    }
+  },
+  {
+    "id": "ch2",
+    "title": "寻找证据",
+    "subtitle": "文件与 **Repository**（代码仓库）",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "**Repository**（代码仓库）：你的数字文件柜",
+          "body": "**Repository**（代码仓库，简称「repo」）是项目所有文件存放的地方。把它想象成一个共享网络驱动器——但更智能。它记住了每个文件的每个版本，所以没有任何东西会真正丢失。你可以在网页浏览器中浏览文件夹、打开文件和阅读文档。"
+        },
+        {
+          "heading": "README 和文件结构",
+          "body": "大多数项目在顶层都有一个 **README** 文件——它就像项目的封面信，解释项目是做什么的以及如何开始。文件被组织在**文件夹**（也叫目录）中，就像你自己电脑上一样。常见的文件夹包括 `src/` 用于源代码，`docs/` 用于文档，以及 `config/` 用于配置。"
+        },
+        {
+          "heading": "在 GitLab 中阅读文件",
+          "body": "你不需要任何特殊软件就能在 GitLab 中阅读文件。只需点击任何文件，就能直接在浏览器中查看其内容。GitLab 甚至会为代码文件添加语法高亮，使其更易阅读。你还可以看到文件最后一次修改的时间和修改者——就像一个内置的审计追踪。"
+        }
+      ]
+    },
+    "game": {
+      "type": "search-find",
+      "instruction": "有人在 Project Phoenix 的代码仓库中留下了一个隐藏的备注。浏览文件树，找到包含关于缺失版本发布线索的文件。",
+      "hints": [
+        "点击文件夹来探索——备注可能藏在子文件夹中。",
+        "检查 docs/ 文件夹——人们经常在文档目录中留下笔记。",
+        "看看 docs/internal/ 里面——有一个叫 'release-notes-draft.md' 的文件，其中有关于缺失版本发布的信息。"
+      ],
+      "elements": [
+        {
+          "id": "root-readme",
+          "name": "README.md",
+          "type": "file",
+          "content": "# Project Phoenix\n\nPinnacle 公司的下一代平台。\n\n## 快速开始\n请查看 docs/ 文件夹获取安装说明。"
+        },
+        {
+          "id": "src-folder",
+          "name": "src",
+          "type": "folder",
+          "children": [
+            {
+              "id": "src-app",
+              "name": "app.js",
+              "type": "file",
+              "content": "// 主应用程序入口\n// 这里没有什么异常——只是标准的启动代码。"
+            },
+            {
+              "id": "src-utils",
+              "name": "utils.js",
+              "type": "file",
+              "content": "// 工具函数\n// 辅助函数中没有隐藏线索。"
+            }
+          ]
+        },
+        {
+          "id": "config-folder",
+          "name": "config",
+          "type": "folder",
+          "children": [
+            {
+              "id": "config-settings",
+              "name": "settings.yml",
+              "type": "file",
+              "content": "environment: production\nversion: 2.5\ndebug: false\n# 标准配置——没有什么不寻常的。"
+            }
+          ]
+        },
+        {
+          "id": "docs-folder",
+          "name": "docs",
+          "type": "folder",
+          "children": [
+            {
+              "id": "docs-setup",
+              "name": "setup-guide.md",
+              "type": "file",
+              "content": "# 安装指南\n按照以下步骤设置你的开发环境。\n1. 安装依赖\n2. 运行安装脚本\n\n这里没有神秘线索——只是枯燥的安装说明。"
+            },
+            {
+              "id": "docs-internal",
+              "name": "internal",
+              "type": "folder",
+              "children": [
+                {
+                  "id": "docs-release-notes",
+                  "name": "release-notes-draft.md",
+                  "type": "file",
+                  "content": "# Release v2.5 — 草稿\n\n**状态：** 缺失——此版本于 3 月 10 日被打了标签，但现在已不可见。\n\n**Dana 的备注：** 我准备了这个版本，包含了 4 个合并请求的功能。3 月 10 日午饭后，release 标签消失了。在标签消失前最后与代码仓库交互的用户是 'jordan_b'。请查看 Issue 了解更多情况。\n\n**包含的功能：**\n- 新的仪表盘界面\n- 性能优化\n- 登录超时的缺陷修复\n- 更新的入职引导流程"
+                },
+                {
+                  "id": "docs-team",
+                  "name": "team-contacts.md",
+                  "type": "file",
+                  "content": "# 团队联系人\n- Dana（发布经理）\n- Jordan（初级开发者）\n- Priya（技术负责人）\n- Sam（QA 工程师）"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tests-folder",
+          "name": "tests",
+          "type": "folder",
+          "children": [
+            {
+              "id": "tests-main",
+              "name": "app.test.js",
+              "type": "file",
+              "content": "// app.js 的测试套件\n// 所有 47 个测试通过。这里没有可疑之处。"
+            }
+          ]
+        }
+      ],
+      "correctAnswer": "docs-release-notes"
+    },
+    "clue": {
+      "title": "发布说明草稿",
+      "description": "一份发布说明草稿揭示了 release v2.5 在 3 月 10 日被打了标签但在午饭后消失了。最后与代码仓库交互的人是 'jordan_b'。",
+      "icon": "📝"
+    },
+    "narrative": {
+      "intro": "现在你已经知道怎么导航了，是时候在代码仓库中搜索证据了。项目中的文件可以讲述一个故事——如果你知道去哪里找的话。有人可能在文件树中留下了面包屑。是时候开始探索了。",
+      "outro": "太棒了，侦探！发布说明草稿告诉我们，release v2.5 在 3 月 10 日被打了标签但在午饭后消失了。而且有一个名字——'jordan_b' 是最后一个接触代码仓库的人。让我们去查看 Issue，看看团队在讨论什么。"
+    }
+  },
+  {
+    "id": "ch3",
+    "title": "证人证词",
+    "subtitle": "**Issue**（议题）与评论",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "**Issue**（议题）：你团队的任务板",
+          "body": "GitLab 中的 **Issue**（议题）就像项目板上的便利贴。每个议题追踪一个单独的任务、缺陷报告或想法。它们有标题、描述和评论线程，团队成员在其中讨论进展。把它们想象成邮件线程——但更有组织、可搜索，并且与实际工作相关联。"
+        },
+        {
+          "heading": "标签、指派人和里程碑",
+          "body": "议题可以通过**标签**（彩色标记，如「bug」或「高优先级」）、**指派人**（谁负责）和**里程碑**（属于哪个版本或截止日期）来组织。就像把你的邮件分类到文件夹，在上面写上某人的名字，并标上截止日期。"
+        },
+        {
+          "heading": "评论线程",
+          "body": "议题中最有价值的部分往往是**评论线程**——一个持续的对话，团队成员在其中分享更新、提出问题和做出决定。评论有时间戳和归属，所以你总能知道谁在什么时候说了什么。就像拥有一个关于某个话题的每次会议记录。"
+        }
+      ]
+    },
+    "game": {
+      "type": "read-answer",
+      "instruction": "仔细阅读下面的议题讨论线程。其中一名团队成员不经意间透露了关于版本发布发生了什么的重要细节。是谁提供了关键信息？",
+      "hints": [
+        "仔细阅读每条评论——注意大家说他们在 3 月 10 日做了什么。",
+        "有一位团队成员提到在版本发布消失的时间前后对分支做了一些操作。",
+        "Jordan 关于清理旧分支的评论是关键——那就是 release 标签被意外删除的时候。"
+      ],
+      "elements": [
+        {
+          "id": "issue-thread",
+          "content": "## Issue #142: Release v2.5 从标签中消失\n**标签：** critical, release\n**指派人：** Dana\n**里程碑：** v2.5 Release\n\n---\n\n**Dana**（发布经理）— 3 月 10 日，下午 3:15：\n团队，release v2.5 不再出现在我们的标签列表中了。我今天上午 10:30 打了标签，一切看起来都正常。午饭后，标签就不见了。今天有人在代码仓库中工作过吗？\n\n---\n\n**Priya**（技术负责人）— 3 月 10 日，下午 3:22：\n好奇怪。我今天上午审查了 MR !87，但没有碰任何标签。我大约 11 点合并了它。会不会是 **Pipeline**（流水线）删除了它？\n\n---\n\n**Sam**（QA 工程师）— 3 月 10 日，下午 3:30：\n我在下午 1 点运行了测试套件，全部通过。我没有直接操作任何分支或标签。我所有的工作都在测试仪表盘上。\n\n---\n\n**Jordan**（初级开发者）— 3 月 10 日，下午 3:45：\n大家好——我午饭后大约 1:30 在清理旧分支。我用了一个脚本来删除已合并的分支和过期的标签。我可能不小心把 v2.5 标签也包含在清理中了…… 😰 如果真的是这样，我真的很抱歉！我只是想保持代码仓库的整洁。\n\n---\n\n**Dana** — 3 月 10 日，下午 3:52：\nJordan，那就解释了时间上的吻合。别担心，我们会想办法恢复的。让我们检查一下 **Merge Request**（合并请求）历史，了解 v2.5 中到底包含了什么。",
+          "question": "哪位团队成员无意中透露了缺失版本发布的原因？",
+          "options": [
+            { "id": "opt-dana", "text": "Dana——她可能在创建标签时出了错" },
+            { "id": "opt-priya", "text": "Priya——她的合并可能覆盖了版本发布" },
+            { "id": "opt-sam", "text": "Sam——测试套件可能触发了清理" },
+            { "id": "opt-jordan", "text": "Jordan——分支清理脚本意外删除了 release 标签" }
+          ]
+        }
+      ],
+      "correctAnswer": "opt-jordan"
+    },
+    "clue": {
+      "title": "证人证词",
+      "description": "初级开发者 Jordan 承认，他在午饭后运行了一个分支清理脚本，意外删除了 v2.5 的 release 标签。这不是蓄意破坏——只是一个出于好意的失误。",
+      "icon": "💬"
+    },
+    "narrative": {
+      "intro": "线索把我们引向了项目的 **Issue**（议题）——团队讨论问题和追踪任务的地方。有一个关于缺失版本发布的紧急议题正在讨论中。是时候阅读对话，弄清楚谁知道什么了。",
+      "outro": "谜团正在成形！初级开发者 Jordan 在清理旧分支时意外删除了 release 标签。这是一个诚实的失误——这里没有坏人，只是有人想保持整洁。但我们仍然需要了解那个版本里包含了什么。让我们去看看 **Merge Request**（合并请求）。"
+    }
+  },
+  {
+    "id": "ch4",
+    "title": "追踪线索",
+    "subtitle": "**Merge Request**（合并请求）",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "**Merge Request**（合并请求）：提交变更",
+          "body": "**Merge Request**（合并请求，通常简称 MR）就像在工作中提交一份提案。你在项目的自己的副本中做了修改，现在你想将它们合并到主版本中。MR 会显示你具体修改了什么，并让其他人在接受之前审查你的工作。就像把一份报告草稿交给经理审批后再归档。"
+        },
+        {
+          "heading": "阅读 MR：描述和差异对比",
+          "body": "每个 MR 都有一个**描述**（解释修改了什么以及为什么）和一个**差异对比**（diff，并排显示每个文件的旧版本和新版本）。描述就像求职信，差异对比就像 Word 文档中的修订标记。审查者会阅读两者来决定这些修改是否可以接受。"
+        },
+        {
+          "heading": "合并过程",
+          "body": "当 MR 获得批准后，它会被**合并**——变更成为主项目的一部分。MR 随后会显示为「已合并」状态，并记录谁批准了它、何时合并的，以及影响了哪些文件。这种审计追踪在出问题时非常有价值，因为你可以追溯每一个变更。"
+        }
+      ]
+    },
+    "game": {
+      "type": "read-answer",
+      "instruction": "以下是 release v2.5 中包含的四个合并请求。审查它们的描述，找出哪一个包含了在需要重新创建版本时可能导致问题的变更。",
+      "hints": [
+        "仔细阅读描述——寻找任何提到覆盖、替换或删除现有内容的内容。",
+        "有一个 MR 对发布配置本身做了修改——这可能很重要。",
+        "MR !89 更新了 CI/CD **Pipeline**（流水线）使用新的标签策略。如果需要重新创建版本，旧的标签格式将不适用于新的流水线——这个 MR 是恢复的关键。"
+      ],
+      "elements": [
+        {
+          "id": "mr-list",
+          "content": "## Release v2.5 中包含的 Merge Request\n\n---\n\n**MR !86 — 新的仪表盘界面**\n*作者：Priya | 合并于：3 月 8 日*\n添加了重新设计的仪表盘，改进了图表和导航。所有更改仅限视觉层——不影响后端。由 Sam 审查。14 个文件已更改。\n\n---\n\n**MR !87 — 性能优化**\n*作者：Sam | 合并于：3 月 9 日*\n优化了报表页面的数据库查询。加载时间从 4.2 秒降低到 1.1 秒。无界面更改。由 Priya 审查。6 个文件已更改。\n\n---\n\n**MR !88 — 登录超时缺陷修复**\n*作者：Jordan | 合并于：3 月 9 日*\n修复了用户在 5 分钟不活动后被注销的问题。将会话超时延长至 30 分钟。小改动，大影响。由 Dana 审查。2 个文件已更改。\n\n---\n\n**MR !89 — 更新发布 **Pipeline**（流水线）**\n*作者：Priya | 合并于：3 月 10 日*\n更新了 CI/CD **Pipeline**（流水线）配置，使用新的语义化版本标签格式（v{major}.{minor}.{patch} 而非 release-{date}）。**重要：** 此 MR 替换了旧的 .gitlab-ci.yml 发布任务。在此次合并之前创建的旧 release 标签将不兼容新的流水线。迁移说明在 **Wiki**（知识库）中。",
+          "question": "哪个合并请求包含了恢复丢失版本的关键信息？",
+          "options": [
+            { "id": "opt-mr86", "text": "MR !86——仪表盘更改可能导致了冲突" },
+            { "id": "opt-mr87", "text": "MR !87——性能优化可能影响了版本发布" },
+            { "id": "opt-mr88", "text": "MR !88——考虑到 Jordan 删除了标签，他的缺陷修复值得怀疑" },
+            { "id": "opt-mr89", "text": "MR !89——流水线更新更改了标签格式，迁移说明在 Wiki 中" }
+          ]
+        }
+      ],
+      "correctAnswer": "opt-mr89"
+    },
+    "clue": {
+      "title": "被更改的 **Pipeline**（流水线）",
+      "description": "MR !89 更改了发布流水线，使用了新的标签格式。旧的 release 标签在新流水线中不起作用——恢复说明记录在项目的 **Wiki**（知识库）中。",
+      "icon": "🔀"
+    },
+    "narrative": {
+      "intro": "我们知道 Jordan 意外删除了标签，但要恢复版本发布，我们需要了解其中包含了什么。**Merge Request**（合并请求）记录了 v2.5 中每个变更的故事。让我们审查它们，看看其中是否有使恢复变得复杂的内容。",
+      "outro": "出色的侦探工作！MR !89 更改了发布流水线，这意味着简单地重新创建旧标签是行不通的。但还有希望——MR 的描述中提到 **Wiki**（知识库）中有迁移说明。那是我们的下一站！"
+    }
+  },
+  {
+    "id": "ch5",
+    "title": "找到解决方案",
+    "subtitle": "**Wiki**（知识库）与文档",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "**Wiki**（知识库）：你项目的知识宝库",
+          "body": "每个 GitLab 项目都可以有一个 **Wiki**（知识库）——一套内置的文档页面。把它想象成一个只为你的项目服务的私人维基百科。团队成员可以创建和编辑页面来记录流程、决策和操作指南。与代码仓库中的文件不同，Wiki 页面专为方便阅读和更新而设计。"
+        },
+        {
+          "heading": "查找文档",
+          "body": "Wiki 以**页面**集合的形式组织，有时通过简单的命名规范分组（如「安装/初始配置」或「指南/发布流程」）。你可以浏览页面列表或使用搜索功能。好的文档就像一个好食谱——它会一步一步地准确告诉你该做什么。"
+        },
+        {
+          "heading": "为什么文档很重要",
+          "body": "在危机时刻——比如版本发布丢失——文档可以力挽狂澜。维护良好的 Wiki 包含操作手册、恢复流程和决策日志。记录流程的团队是出问题时恢复最快的团队。正如俗话所说：「写文档的最佳时机是在你需要它之前。」"
+        }
+      ]
+    },
+    "game": {
+      "type": "search-find",
+      "instruction": "合并请求中提到了 Wiki 中的恢复说明。浏览 Wiki 页面，找到说明如何使用新流水线重新创建版本发布的文档。",
+      "hints": [
+        "浏览 Wiki 页面——寻找任何与版本发布或迁移相关的内容。",
+        "'指南' 部分可能有流程文档。",
+        "查看'指南'下的'发布迁移指南'页面——它包含逐步的恢复说明。"
+      ],
+      "elements": [
+        {
+          "id": "wiki-home",
+          "name": "Home",
+          "type": "file",
+          "content": "# Project Phoenix Wiki\n\n欢迎来到 Project Phoenix 知识库。\n\n## 快速链接\n- [安装指南](Setup/Getting-Started)\n- [发布流程](Guides/Release-Process)\n- [团队花名册](Team/Members)\n\n关于新的发布流水线，请查看[发布迁移指南](Guides/Release-Migration-Guide)。"
+        },
+        {
+          "id": "wiki-setup",
+          "name": "Setup",
+          "type": "folder",
+          "children": [
+            {
+              "id": "wiki-getting-started",
+              "name": "Getting Started",
+              "type": "file",
+              "content": "# 快速开始\n\n1. 克隆代码仓库\n2. 使用 `npm install` 安装依赖\n3. 运行 `npm start` 在本地启动\n\n这里没有版本恢复信息——只是标准的安装步骤。"
+            },
+            {
+              "id": "wiki-environments",
+              "name": "Environments",
+              "type": "file",
+              "content": "# 环境\n\n- **开发环境：** dev.phoenix.internal\n- **预发布环境：** staging.phoenix.internal\n- **生产环境：** phoenix.pinnacle.com\n\n标准环境文档。"
+            }
+          ]
+        },
+        {
+          "id": "wiki-guides",
+          "name": "Guides",
+          "type": "folder",
+          "children": [
+            {
+              "id": "wiki-release-process",
+              "name": "Release Process",
+              "type": "file",
+              "content": "# 发布流程\n\n1. 确保该里程碑的所有 MR 已合并\n2. 从主分支创建标签\n3. CI/CD **Pipeline**（流水线）将自动构建和部署\n\n**注意：** 此流程已于三月更新。请查看发布迁移指南了解新步骤。"
+            },
+            {
+              "id": "wiki-migration-guide",
+              "name": "Release Migration Guide",
+              "type": "file",
+              "content": "# 发布迁移指南\n\n**作者：** Priya | **最后更新：** 3 月 10 日\n\n## 背景\n自 MR !89 起，我们使用语义化版本标签（v{major}.{minor}.{patch}）替代旧的基于日期的格式。\n\n## 如何在新系统下重新创建版本\n\n1. 找到旧版本指向的 **Commit**（提交）SHA：进入 **Repository > Commits** 找到发布日期的合并提交\n2. 使用新格式创建新标签：`git tag v2.5.0 <commit-sha>`\n3. 推送标签：`git push origin v2.5.0`\n4. 新的流水线将自动识别语义化版本标签并重新构建版本\n\n## 重要事项\n- 旧的标签格式（`release-20260310`）将不会触发新的流水线\n- 你必须使用语义化版本格式\n- 如需帮助确认正确的 **Commit**（提交），请联系 Priya\n\n**这是恢复在迁移之前创建的任何丢失 release 标签的方案。**"
+            },
+            {
+              "id": "wiki-code-review",
+              "name": "Code Review Guidelines",
+              "type": "file",
+              "content": "# 代码审查指南\n\n- 每个 MR 至少需要一个批准\n- 检查测试、文档和清晰的提交信息\n- 在反馈中保持友善和建设性\n\n标准代码审查实践——与缺失的版本发布无关。"
+            }
+          ]
+        },
+        {
+          "id": "wiki-team",
+          "name": "Team",
+          "type": "folder",
+          "children": [
+            {
+              "id": "wiki-members",
+              "name": "Members",
+              "type": "file",
+              "content": "# 团队成员\n\n- **Dana** — 发布经理\n- **Priya** — 技术负责人\n- **Jordan** — 初级开发者\n- **Sam** — QA 工程师\n\n如需权限申请，请联系团队负责人（Priya）。"
+            }
+          ]
+        }
+      ],
+      "correctAnswer": "wiki-migration-guide"
+    },
+    "clue": {
+      "title": "恢复方案",
+      "description": "Wiki 中的发布迁移指南包含了使用新的语义化版本格式重新创建版本的分步说明。旧的标签格式不起作用——你需要使用 v2.5.0。",
+      "icon": "📚"
+    },
+    "narrative": {
+      "intro": "合并请求将我们引向了 Wiki 中的恢复说明。项目 Wiki 是我们解开这个谜团之前的最后一站。这些页面中的某处，藏着恢复缺失版本发布的解决方案。",
+      "outro": "你找到了恢复方案！Wiki 中的发布迁移指南包含了重新创建版本所需的所有信息。旧标签被 Jordan 的清理脚本删除了，而新的流水线需要语义化版本标签。解决方案很明确——现在让我们把所有线索整合起来。"
+    }
+  },
+  {
+    "id": "epilogue",
+    "title": "案件终结",
+    "subtitle": "最终推理",
+    "lesson": {
+      "sections": [
+        {
+          "heading": "我们学到了什么",
+          "body": "在这次调查过程中，你探索了 **GitLab** 的核心功能：浏览 **Project**（项目）和 **Group**（群组），在 **Repository**（代码仓库）中查找文件，阅读 **Issue**（议题）及其评论线程，分析 **Merge Request**（合并请求）及其变更，以及在 **Wiki**（知识库）中找到关键文档。这些是数千个团队每天用来协作开发软件的工具。"
+        },
+        {
+          "heading": "全貌",
+          "body": "事情的经过是这样的：Dana 在 3 月 10 日上午创建了 release v2.5。同一天，Priya 的 MR !89 将发布流水线更改为使用新的标签格式。午饭后，Jordan 运行了一个清理脚本，意外删除了 release 标签。由于流水线的变更，版本不能简单地用旧方式重新打标签——团队需要按照 Wiki 中的迁移指南，创建一个指向原始 **Commit**（提交）的新语义化版本标签（v2.5.0）。"
+        },
+        {
+          "heading": "没有坏人，只有成长",
+          "body": "最重要的一课是：错误会发生，而当你有好的工具时，它们几乎总是可以修复的。**版本控制**即使在标签被删除时也保证了代码的安全。**Issue**（议题）让团队能够透明地沟通。**Merge Request**（合并请求）提供了清晰的变更历史。**Wiki**（知识库）保存了恢复说明。GitLab 不仅帮助构建了软件——它还帮助拯救了软件。"
+        }
+      ]
+    },
+    "game": {
+      "type": "puzzle-solve",
+      "instruction": "你已经收集了所有线索。现在选择正确的结论来解开「消失的版本发布」之谜。",
+      "hints": [
+        "回顾你收集的线索——谁删除了标签，为什么不能简单地重新创建？",
+        "记住：Jordan 的清理是意外的，而且流水线在同一天发生了更改。",
+        "答案既涉及意外删除，也涉及需要使用迁移指南中的新标签格式。"
+      ],
+      "elements": [
+        {
+          "id": "conclusion-sabotage",
+          "text": "Jordan 故意删除了版本发布以隐藏登录超时修复中的一个缺陷。版本应该被完全回滚。",
+          "isCorrect": false
+        },
+        {
+          "id": "conclusion-pipeline",
+          "text": "MR !89 中的新 CI/CD 流水线自动删除了旧标签。Priya 需要修复流水线配置。",
+          "isCorrect": false
+        },
+        {
+          "id": "conclusion-correct",
+          "text": "Jordan 的清理脚本意外删除了 v2.5 标签。要恢复，团队必须按照 Wiki 的发布迁移指南中描述的方式，使用语义化版本格式（v2.5.0）创建新标签。",
+          "isCorrect": true
+        },
+        {
+          "id": "conclusion-lost",
+          "text": "由于标签被删除，版本已永久丢失。团队需要重新完成四个合并请求中的所有工作。",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswer": "conclusion-correct"
+    },
+    "clue": {
+      "title": "案件终结",
+      "description": "谜团已解开！版本发布因意外清理而消失，恢复路径记录在 Wiki 中。没有代码丢失——GitLab 保证了一切安全。",
+      "icon": "🧩"
+    },
+    "narrative": {
+      "intro": "所有线索已经收集完毕。邮件、文件树、议题讨论、合并请求和 Wiki——它们都指向了同一个结论。是时候做出你的最终推理，结案了。",
+      "outro": "案件终结，侦探！你已经解开了「消失的版本发布」之谜。通过你的调查，你不仅找到了答案——你还学会了像专业人士一样使用 GitLab。**Project**（项目）、**Repository**（代码仓库）、**Issue**（议题）、**Merge Request**（合并请求）和 **Wiki**（知识库）：这些是让软件团队保持组织性和应变能力的工具。记住，即使事情出了差错，只要你知道去哪里找，证据总是在那里。恭喜你！"
+    }
+  }
+]
