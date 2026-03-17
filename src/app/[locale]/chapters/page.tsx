@@ -1,6 +1,8 @@
 "use client";
 
+import { useEffect } from "react";
 import { useTranslations, useLocale } from "next-intl";
+import { useRouter } from "@/i18n/navigation";
 import { useGameState } from "@/components/GameStateProvider";
 import TopBar from "@/components/ui/TopBar";
 import CaseBoard from "@/components/ui/CaseBoard";
@@ -11,8 +13,15 @@ export default function ChaptersPage() {
   const locale = useLocale();
   const { state, loaded } = useGameState();
   const chapters = getChapters(locale);
+  const router = useRouter();
 
-  if (!loaded) return null;
+  useEffect(() => {
+    if (loaded && !state.playerName) {
+      router.replace("/");
+    }
+  }, [loaded, state.playerName, router]);
+
+  if (!loaded || !state.playerName) return null;
 
   return (
     <>
